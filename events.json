@@ -1,278 +1,6 @@
 {
  "events": [
   {
-   "address": "Testing Ground Bus Stop, Alausa, Ikeja",
-   "ageLimit": null,
-   "area": "Ikeja",
-   "changeLog": [
-    {
-     "date": "2026-10-31",
-     "description": "Listed — Chunesday Festival at Eridan Space, Ikeja: Afrobeats/Amapiano/hip-hop/throwbacks, from ₦10,000 via Popout Tickets."
-    },
-    {
-     "date": "2026-11-11",
-     "description": "Tickets now on sale — regular ₦10,000, stage access VIP ₦30,000, tables from ₦500,000."
-    }
-   ],
-   "date": "2026-11-29",
-   "description": "The Tuesday party Chunesday turns into a full festival night of Afrobeats, Amapiano, hip-hop and throwbacks at Eridan Space, Ikeja.",
-   "doorsTime": "6 PM",
-   "eventType": "club",
-   "flyerDetailImageUrl": "https://raw.githubusercontent.com/fabat01/ravewatchlagos-data/main/images/posters/5e3ee232e2a90d77e3d1dd5178635b921df61f976d78fca9199cca1fdc33fa6a-detail.webp",
-   "flyerImageUrl": null,
-   "genres": [
-    "Afrobeats",
-    "Amapiano",
-    "Hip Hop"
-   ],
-   "id": "chunesday-festival-2026-11-29",
-   "lastVerified": "2026-11-29",
-   "name": "Chunesday Festival",
-   "organiser": "Unknown organiser",
-   "priceTiers": [
-    {
-     "name": "Regular",
-     "note": null,
-     "priceNaira": 10000
-    },
-    {
-     "name": "Stage access VIP",
-     "note": null,
-     "priceNaira": 30000
-    },
-    {
-     "name": "VIP table (5)",
-     "note": null,
-     "priceNaira": 500000
-    },
-    {
-     "name": "VIP table (10)",
-     "note": null,
-     "priceNaira": 1000000
-    },
-    {
-     "name": "Premium table (15)",
-     "note": null,
-     "priceNaira": 3000000
-    }
-   ],
-   "series": "Chunesday",
-   "sourceLinks": [
-    "https://www.jaiyetracker.com/event/chunesday-festival-1129",
-    "https://popouttickets.com/events/Chunesdayfestival"
-   ],
-   "ticketLink": "https://popouttickets.com/events/Chunesdayfestival",
-   "ticketNote": "Tickets via Popout Tickets. Runs 6 PM–4 AM.",
-   "ticketStatus": "ticketsOnSale",
-   "unprovenPromoter": false,
-   "venueName": "Eridan Space"
-  },
-  {
-   "address": "Plot 8, Kusenla Road, Ikate Elegushi",
-   "area": "Ikate",
-   "changeLog": [
-    {
-     "date": "2026-11-11",
-     "description": "Listed — three-DJ silent disco at The Back Lounge, Ikate, 6 PM–5 AM; tickets from ₦10,000."
-    }
-   ],
-   "date": "2026-11-29",
-   "description": "Three-DJ silent disco at The Back Lounge, Ikate — three channels, one night, 6 PM–5 AM.",
-   "doorsTime": "6 PM",
-   "eventType": "club",
-   "flyerDetailImageUrl": "https://raw.githubusercontent.com/fabat01/ravewatchlagos-data/main/images/posters/b4802602ed86d083344e2d16cb2abf462848edfe7546753c43f740c561edb0c4-detail.webp",
-   "genres": [],
-   "id": "frequency-silent-disco-party-2026-11-29",
-   "lastVerified": "2026-11-29",
-   "name": "Frequency: Silent Disco Party",
-   "organiser": "Unknown organiser",
-   "priceTiers": [
-    {
-     "name": "REGULAR",
-     "note": null,
-     "priceNaira": 10000
-    },
-    {
-     "name": "GROUP OF 4",
-     "note": null,
-     "priceNaira": 35000
-    },
-    {
-     "name": "VIP",
-     "note": null,
-     "priceNaira": 100000
-    }
-   ],
-   "sourceLinks": [
-    "https://tix.africa/discover/frequency-november-edition"
-   ],
-   "ticketLink": "https://tix.africa/discover/frequency-november-edition",
-   "ticketNote": "Three-DJ silent disco — regular ₦10,000, group of 4 ₦35,000, VIP ₦100,000. Runs 6 PM–5 AM.",
-   "ticketStatus": "ticketsOnSale",
-   "unprovenPromoter": false,
-   "venueName": "The Back Lounge"
-  },
-  {
-   "address": "Bayeku Road, Agunfoye Junction, opposite Olasco Plaza, Igbogbo",
-   "ageLimit": null,
-   "area": "Igbogbo",
-   "changeLog": [
-    {
-     "date": "2026-11-02",
-     "description": "Listed — Silent Disco Party with DJ HM at Soft Spot Club and Lounge, Igbogbo."
-    },
-    {
-     "date": "2026-11-11",
-     "description": "Doors time corrected to 8 PM; at-the-gate price ₦5,000 added; channels are House, Afrobeats and Amapiano."
-    },
-    {
-     "date": "2026-11-25",
-     "description": "Type corrected to Rave"
-    },
-    {
-     "date": "2026-11-29",
-     "description": "Doors time corrected to 9 PM."
-    },
-    {
-     "date": "2026-11-29",
-     "description": "DJ name corrected to DJ HM."
-    }
-   ],
-   "date": "2026-11-29",
-   "description": "Silent disco party by DJ HM at Soft Spot Club and Lounge, Igbogbo — headphones and multiple channels, 9 PM. Pre-order ₦3,000.",
-   "djs": [
-    "DJ HM"
-   ],
-   "doorsTime": "9 PM",
-   "eventType": "rave",
-   "flyerDetailImageUrl": "https://raw.githubusercontent.com/fabat01/ravewatchlagos-data/main/images/posters/6517a0cad7a2af1b6a7579f21261a06abaaf63bd988e92b8c8d8eb1347ec4365-detail.webp",
-   "flyerImageUrl": null,
-   "genres": [
-    "House",
-    "Afrobeats",
-    "Amapiano"
-   ],
-   "id": "silent-disco-party-2026-11-29",
-   "lastVerified": "2026-11-29",
-   "name": "Silent Disco Party",
-   "organiser": "House of Rythm",
-   "priceTiers": [
-    {
-     "name": "Pre-order",
-     "note": null,
-     "priceNaira": 3000
-    },
-    {
-     "name": "At the Gate",
-     "note": null,
-     "priceNaira": 5000
-    }
-   ],
-   "series": null,
-   "sourceLinks": [
-    "https://www.sellenda.com.ng/events/silent-disco-party"
-   ],
-   "ticketLink": "https://www.sellenda.com.ng/events/silent-disco-party",
-   "ticketNote": "Tickets on sale on Sellenda: Pre-order ₦3,000.",
-   "ticketStatus": "ticketsOnSale",
-   "unprovenPromoter": true,
-   "venueName": "Soft Spot Club and Lounge"
-  },
-  {
-   "address": "Victoria Island",
-   "ageLimit": null,
-   "area": "Victoria Island",
-   "attendingCount": 1,
-   "changeLog": [
-    {
-     "date": "2026-10-22T00:00:00.000",
-     "description": "Listed — 2026 edition is explicitly a DJ-led party-night (per BusinessDay), not a seated runway show; announced, prices/doors TBA."
-    },
-    {
-     "date": "2026-10-24T00:00:00.000",
-     "description": "Venue corroborated — Balmoral Convention Centre, Federal Palace Hotel, VI (BusinessDay); still no ticket page"
-    },
-    {
-     "date": "2026-10-24T00:00:00.000",
-     "description": "Tickets went on sale on DOT TIX: 7th Avenue ₦20,000 / High Voltage ₦50,000 / Velvet Current ₦100,000 (buyable) — status announced → ticketsOnSale"
-    },
-    {
-     "date": "2026-10-24T00:00:00.000",
-     "description": "Also on sale on Book't: General ₦20,000 / VIP ₦50,000 / Voltage Table ₦1,000,000 / Velvet Current ₦1,500,000. Doors time still to be confirmed (6 PM per the poster). DOT TIX remains the main ticket route."
-    },
-    {
-     "date": "2026-10-27T00:00:00.000",
-     "description": "Venue confirmed: Balmoral Convention Centre ('Fashion Rave Experience' with DJ sets); doors 6 PM."
-    },
-    {
-     "date": "2026-11-01",
-     "description": "Poster time 6 PM; Regular ₦20,000 / VIP ₦50,000 / tables ₦1,000,000 and ₦1,500,000. Main tickets stay on DOT TIX; venue Balmoral Convention Centre."
-    },
-    {
-     "date": "2026-11-10",
-     "description": "Tables added: Voltage Table ₦1,000,000 and Velvet Current Table ₦1,500,000 on Book't."
-    },
-    {
-     "date": "2026-11-14",
-     "description": "Ticket prices corrected to the live DOT TIX listing: 7th Avenue is now free, High Voltage ₦20,000, Velvet Current ₦50,000. Tables unchanged."
-    }
-   ],
-   "date": "2026-11-29T00:00:00.000",
-   "description": "Bare Fashion Evening's 2026 edition is a party-night first — designer showcases woven into a DJ-led night with live performers and percussionists, not a seated runway show.",
-   "doorsTime": "6 PM",
-   "eventType": "club",
-   "flyerDetailImageUrl": "https://raw.githubusercontent.com/fabat01/ravewatchlagos-data/main/images/posters/1354fc2e554841437120361a798826dbf5dd97d0eeb246021251ebff0d95f89c-detail.webp",
-   "flyerImageUrl": null,
-   "genres": [
-    "Afrobeats",
-    "Dance"
-   ],
-   "id": "bare-fashion-evening-2026-11-29",
-   "lastVerified": "2026-11-29",
-   "name": "BARE FASHION EVENING: Threads of Energy",
-   "organiser": "Bare Fashion Evening (Jonarry Agraka)",
-   "priceTiers": [
-    {
-     "name": "7th Avenue",
-     "note": null,
-     "priceNaira": 0
-    },
-    {
-     "name": "High Voltage",
-     "note": null,
-     "priceNaira": 20000
-    },
-    {
-     "name": "Velvet Current",
-     "note": null,
-     "priceNaira": 50000
-    },
-    {
-     "name": "Voltage Table",
-     "note": "table of 12, on Book't",
-     "priceNaira": 1000000
-    },
-    {
-     "name": "Velvet Current Table",
-     "note": "table of 10, on Book't",
-     "priceNaira": 1500000
-    }
-   ],
-   "series": "Bare Fashion Evening",
-   "sourceLinks": [
-    "https://businessday.ng/bd-weekender/article/bare-fashion-evening-unveils-threads-of-energy-rave-experience-for-november-2026/",
-    "https://www.instagram.com/p/Dcq8n7vNRtI/",
-    "https://tix.dot360.co/event/bare-fashion-evening-2026",
-    "https://event.getbookt.io/bare-fashion-evening-jonarry-2026",
-    "https://getbookt.io/events/bare-fashion-evening-jonarry-2026"
-   ],
-   "ticketLink": "https://tix.dot360.co/event/bare-fashion-evening-2026",
-   "ticketNote": "Tickets on sale on DOT TIX (organiser account: ACE PRIMEIRO LIMITED). 'Fashion Rave Experience' with electrifying DJ sets and after-party access; 7.5% VAT added at checkout. Also on sale on Book't, including tables.",
-   "ticketStatus": "ticketsOnSale",
-   "unprovenPromoter": false,
-   "venueName": "Balmoral Convention Centre, Federal Palace Hotel"
-  },
-  {
    "address": "4B Musa Yar'Adua Street, Victoria Island",
    "ageLimit": "21+",
    "area": "Victoria Island",
@@ -303,7 +31,7 @@
    "instagram": {
     "organiser": "@octolagos"
    },
-   "lastVerified": "2026-11-29",
+   "lastVerified": "2026-11-30",
    "name": "Octo Frequency",
    "organiser": "Octo Lagos",
    "priceTiers": [
@@ -412,7 +140,7 @@
    "flyerImageUrl": null,
    "genres": [],
    "id": "wave-district-splash-party-2026-12-03",
-   "lastVerified": "2026-11-27",
+   "lastVerified": "2026-11-30",
    "name": "Wave District Splash Party",
    "organiser": "Wave District",
    "priceTiers": [
@@ -573,7 +301,7 @@
     "Amapiano"
    ],
    "id": "liv-after-dark-2026-12-04",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-11-30",
    "name": "LIV After Dark",
    "organiser": "LIVbykuiknosh",
    "priceTiers": [
@@ -759,7 +487,7 @@
    ],
    "id": "party-with-the-unknown-3-0-2026-12-04",
    "instagram": null,
-   "lastVerified": "2026-11-27",
+   "lastVerified": "2026-11-30",
    "name": "Party With The Unknown 3.0: The Rooftop Party",
    "organiser": "Party With The Unknown",
    "priceTiers": [
@@ -793,6 +521,10 @@
     {
      "date": "2026-11-29",
      "description": "Listed — South Social, TheChibyVerse's Friday-night Afrobeats party at Curate Lagos and Shiro Lagos, Landmark Village, Oniru, from 8 PM."
+    },
+    {
+     "date": "2026-11-30",
+     "description": "Tickets now on sale via Chowdeck — ₦10,000 online, ₦15,000 at the door, ₦25,000 from 1 AM."
     }
    ],
    "date": "2026-12-04",
@@ -805,7 +537,7 @@
     "Afrobeats"
    ],
    "id": "south-social-2026-12-04",
-   "lastVerified": "2026-11-29",
+   "lastVerified": "2026-11-30",
    "name": "South Social",
    "organiser": "TheChibyVerse",
    "priceTiers": [
@@ -826,11 +558,12 @@
    "sourceLinks": [
     "https://www.thechibyverse.com/south-social/december-4-2026/",
     "https://www.thechibyverse.com/afrobeats-parties-in-lagos/",
-    "https://www.thechibyverse.com/lagos-parties/"
+    "https://www.thechibyverse.com/lagos-parties/",
+    "https://chowdeck.rsvp/south-social-december-4th1795977636154"
    ],
-   "ticketLink": null,
-   "ticketNote": "Tickets on Chowdeck — ₦10,000 online, ₦15,000 at the door, ₦25,000 from 1 AM; tables via WhatsApp 0703 553 2279; the ticket link is being confirmed.",
-   "ticketStatus": "announced",
+   "ticketLink": "https://chowdeck.rsvp/south-social-december-4th1795977636154",
+   "ticketNote": "Tickets on Chowdeck — ₦10,000 online, ₦15,000 at the door, ₦25,000 from 1 AM; tables via WhatsApp 0703 553 2279.",
+   "ticketStatus": "ticketsOnSale",
    "unprovenPromoter": false,
    "venueName": "Curate Lagos and Shiro Lagos"
   },
@@ -850,7 +583,7 @@
    "flyerDetailImageUrl": "https://raw.githubusercontent.com/fabat01/ravewatchlagos-data/main/images/posters/9c980886bfa49a6f1e5325c53615c4906a233155c3baebfabbfc06ba690972dc-detail.webp",
    "genres": [],
    "id": "the-experience-by-bk-2026-12-04",
-   "lastVerified": "2026-11-27",
+   "lastVerified": "2026-11-30",
    "name": "The Experience by $bk",
    "organiser": "Brian Somto",
    "priceTiers": [
@@ -908,7 +641,7 @@
     "R&B"
    ],
    "id": "backroom-2026-12-05",
-   "lastVerified": "2026-11-27",
+   "lastVerified": "2026-11-30",
    "name": "Backroom",
    "organiser": "Unknown organiser",
    "priceTiers": [
@@ -990,7 +723,7 @@
     "Afrobeats"
    ],
    "id": "downtime-lasucom-back-to-school-party-2026-12-05",
-   "lastVerified": "2026-11-29",
+   "lastVerified": "2026-11-30",
    "name": "Downtime: LASUCOM Back to School Party",
    "organiser": "Unknown organiser",
    "priceTiers": [
@@ -1032,7 +765,7 @@
    "flyerImageUrl": null,
    "genres": [],
    "id": "jingle-jam-2026-12-05",
-   "lastVerified": "2026-11-27",
+   "lastVerified": "2026-11-30",
    "name": "JINGLE & JAM",
    "organiser": "Gawdzilla Events",
    "priceTiers": [
@@ -1072,7 +805,7 @@
    "flyerImageUrl": null,
    "genres": [],
    "id": "jojos-house-pool-party-2026-12-05",
-   "lastVerified": "2026-11-20",
+   "lastVerified": "2026-11-30",
    "name": "Jojo's House Pool Party",
    "organiser": "Unknown organiser",
    "priceTiers": [
@@ -1129,7 +862,7 @@
    "instagram": {
     "organiser": "@NFL_WITHRAVYDJ"
    },
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-11-30",
    "name": "No Filter with RavyDJ and Friends",
    "organiser": "No Filter Lagos",
    "priceTiers": [
@@ -1179,7 +912,7 @@
    "flyerDetailImageUrl": "https://raw.githubusercontent.com/fabat01/ravewatchlagos-data/main/images/posters/2ed4da668f6b3de1f9769c9c4e7d8c88ed87eefc8cd00781ed98f8d900884a95-detail.webp",
    "genres": [],
    "id": "pool-therapy-2-0-2026-12-05",
-   "lastVerified": "2026-11-27",
+   "lastVerified": "2026-11-30",
    "name": "Pool Therapy 2.0",
    "organiser": "Unknown organiser",
    "priceTiers": [
@@ -1292,7 +1025,7 @@
    "flyerImageUrl": null,
    "genres": [],
    "id": "red-bull-spin-it-loud-national-final-2026-2026-12-05",
-   "lastVerified": "2026-11-27",
+   "lastVerified": "2026-11-30",
    "name": "Red Bull Spin It Loud National Final 2026",
    "organiser": "Red Bull",
    "priceTiers": [
@@ -1330,7 +1063,7 @@
    "flyerDetailImageUrl": "https://raw.githubusercontent.com/fabat01/ravewatchlagos-data/main/images/posters/80de53177a07243d70dd60f1c46d9f42569ee0231f39d94727b58b531ff76ff3-detail.webp",
    "genres": [],
    "id": "splash-after-dark-2026-12-05",
-   "lastVerified": "2026-11-27",
+   "lastVerified": "2026-11-30",
    "name": "Splash After Dark",
    "organiser": "Unknown organiser",
    "priceTiers": [
@@ -1378,7 +1111,7 @@
    "flyerDetailImageUrl": "https://raw.githubusercontent.com/fabat01/ravewatchlagos-data/main/images/posters/d9289c32a64fa8ca402c104080405a477d95fb9c8ffa3acdc16cf06762ca6790-detail.webp",
    "genres": [],
    "id": "the-anniversary-by-rave-room-2026-12-05",
-   "lastVerified": "2026-11-27",
+   "lastVerified": "2026-11-30",
    "name": "The Anniversary by Rave Room",
    "organiser": "Rave Room",
    "priceTiers": [
@@ -1427,7 +1160,7 @@
    "flyerDetailImageUrl": "https://raw.githubusercontent.com/fabat01/ravewatchlagos-data/main/images/posters/bc68143a1402d145dd49d62f8c407fc1512e869c6e10b0ea5c20fbbf671a236e-detail.webp",
    "genres": [],
    "id": "the-apotheosis-party-vibes-and-vices-2026-12-05",
-   "lastVerified": "2026-11-27",
+   "lastVerified": "2026-11-30",
    "name": "The Apotheosis Party: Vibes and Vices",
    "organiser": "Unknown organiser",
    "priceTiers": [
@@ -1464,7 +1197,7 @@
    "instagram": {
     "organiser": "@thenightshift.ng"
    },
-   "lastVerified": "2026-11-27",
+   "lastVerified": "2026-11-30",
    "name": "The Night Shift",
    "organiser": "Unknown organiser",
    "priceTiers": [
@@ -1623,7 +1356,7 @@
    "flyerImageUrl": null,
    "genres": [],
    "id": "the-playground-lock-off-edition-2026-12-04",
-   "lastVerified": "2026-11-27",
+   "lastVerified": "2026-11-30",
    "name": "THE PLAYGROUND LOCK OFF EDITION",
    "organiser": "PARTYPULSE",
    "priceTiers": [
@@ -1699,7 +1432,7 @@
    "flyerImageUrl": null,
    "genres": [],
    "id": "vibes-voltage-splash-party-40-2026-12-05",
-   "lastVerified": "2026-11-22",
+   "lastVerified": "2026-11-30",
    "name": "Vibes Voltage Splash Party 4.0 - All White Edition",
    "organiser": "Partyenigma",
    "priceTiers": [
@@ -1760,7 +1493,7 @@
    "flyerImageUrl": null,
    "genres": [],
    "id": "breaking-gravity-denim-after-dark-2026-12-06",
-   "lastVerified": "2026-11-27",
+   "lastVerified": "2026-11-30",
    "name": "Breaking Gravity: Denim After Dark",
    "organiser": "Zero Gravity and Break Out",
    "priceTiers": [
@@ -1853,7 +1586,7 @@
    "flyerImageUrl": null,
    "genres": [],
    "id": "liah-bash-all-white-beach-party-2026-12-06",
-   "lastVerified": "2026-11-27",
+   "lastVerified": "2026-11-30",
    "name": "LIAH & BASH All White Beach Party",
    "organiser": "Liah & Bash",
    "priceTiers": [
@@ -1907,7 +1640,7 @@
    "instagram": {
     "organiser": "@rizzmatic.asf"
    },
-   "lastVerified": "2026-11-27",
+   "lastVerified": "2026-11-30",
    "name": "RIZZMATIC III: TOUR DE FORCE",
    "organiser": "Rizzmatic The Party",
    "priceTiers": [
@@ -1959,7 +1692,7 @@
     "Afrobeats"
    ],
    "id": "westsiders-ultra-groove-day-party-2026-12-06",
-   "lastVerified": "2026-11-29",
+   "lastVerified": "2026-11-30",
    "name": "Westsiders Ultra Groove: Day Party",
    "organiser": "Unknown organiser",
    "priceTiers": [
@@ -2080,7 +1813,7 @@
    "flyerImageUrl": null,
    "genres": [],
    "id": "the-88-takeover-2026-12-09",
-   "lastVerified": "2026-11-27",
+   "lastVerified": "2026-11-30",
    "name": "The 88 Takeover",
    "organiser": "88",
    "priceTiers": [
@@ -2106,6 +1839,48 @@
    "venueName": "Voda Beach Club"
   },
   {
+   "address": null,
+   "ageLimit": "18+",
+   "area": "Iyana Ipaja",
+   "changeLog": [
+    {
+     "date": "2026-11-30",
+     "description": "Listed — Baddies and Ballers house party in Iyana Ipaja, 8 PM till dawn. Baddies ₦5,000, ballers ₦20,000."
+    }
+   ],
+   "date": "2026-12-10",
+   "description": "Vibes Cartel Ent’s Baddies and Ballers house party in Iyana Ipaja — top DJs and a hypeman, 8 PM till dawn. Baddies ₦5,000, ballers ₦20,000. 18+. The exact venue hasn’t been announced yet.",
+   "doorsTime": "8 PM",
+   "endDate": null,
+   "eventType": "club",
+   "flyerDetailImageUrl": "https://raw.githubusercontent.com/fabat01/ravewatchlagos-data/main/images/posters/fcf6dfd4af41dbf976ccce16bdd813414b323970157d5486feab2c2d6c15f8ea-detail.webp",
+   "flyerImageUrl": null,
+   "genres": [],
+   "id": "baddies-and-ballers-house-party-2026-12-10",
+   "lastVerified": "2026-11-30",
+   "name": "BADDIES AND BALLERS HOUSE PARTY",
+   "organiser": "Vibes Cartel Ent",
+   "priceTiers": [
+    {
+     "name": "Baddies",
+     "priceNaira": 5000
+    },
+    {
+     "name": "Ballers",
+     "priceNaira": 20000
+    }
+   ],
+   "series": null,
+   "sourceLinks": [
+    "https://vibescartel-ent.globiqo.app/e/baddies-and-ballers-house-party"
+   ],
+   "ticketLink": "https://vibescartel-ent.globiqo.app/e/baddies-and-ballers-house-party",
+   "ticketNote": "Tickets on sale on Globiqo — Baddies ₦5,000, Ballers ₦20,000. 18+. The exact venue hasn’t been announced yet.",
+   "ticketStatus": "ticketsOnSale",
+   "unprovenPromoter": false,
+   "venueName": null
+  },
+  {
    "address": "75 Bode Thomas Street, Surulere",
    "area": "Surulere",
    "changeLog": [
@@ -2127,7 +1902,7 @@
     "Afro House"
    ],
    "id": "eko-groove-mainland-spinall-2026-12-10",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-11-30",
    "name": "Èkó Groove Mainland: SPINALL",
    "organiser": "Èkó Groove",
    "priceTiers": [
@@ -2181,7 +1956,7 @@
    "flyerImageUrl": null,
    "genres": [],
    "id": "gawdzilla-landfall-lagos-2026-12-12",
-   "lastVerified": "2026-11-27",
+   "lastVerified": "2026-11-30",
    "name": "Jingle & Jam: Pilot",
    "organiser": "Gawdzilla Events",
    "priceTiers": [
@@ -2292,7 +2067,7 @@
    "flyerImageUrl": null,
    "genres": [],
    "id": "lavida-fiesta-1-0-2026-12-11",
-   "lastVerified": "2026-11-27",
+   "lastVerified": "2026-11-30",
    "name": "Lavida Fiesta 1.0",
    "organiser": "HORUFRAME Creative Industries Limited",
    "priceTiers": [
@@ -2338,7 +2113,7 @@
    "flyerImageUrl": null,
    "genres": [],
    "id": "mask-party-with-thaslimedj-and-thamaskdj-oppizzy-2026-12-11",
-   "lastVerified": "2026-11-27",
+   "lastVerified": "2026-11-30",
    "name": "Mask Party with ThaSlimeDJ and ThaMaskDJ Oppizzy",
    "organiser": "Unknown organiser",
    "priceTiers": [
@@ -2433,7 +2208,7 @@
    "flyerDetailImageUrl": "https://raw.githubusercontent.com/fabat01/ravewatchlagos-data/main/images/posters/359c605c051d69a6a0954fc35235065aa11df1a2acc327f5efc78e4b29465734-detail.webp",
    "genres": [],
    "id": "raise-the-roof-vol-2-the-rave-2026-12-11",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-11-30",
    "name": "Raise the Roof Vol. 2: The Rave",
    "organiser": "Shally of Lagos and BadGangParty",
    "priceTiers": [
@@ -2499,7 +2274,7 @@
    "genres": [],
    "id": "retro-rave-nostalgia-party-2026-12-11",
    "instagram": null,
-   "lastVerified": "2026-11-27",
+   "lastVerified": "2026-11-30",
    "name": "Retro Rave: NOSTALGIA PARTY",
    "organiser": "Unknown organiser",
    "priceTiers": [
@@ -2546,7 +2321,7 @@
    ],
    "id": "surulere-splash-party-2-0-obleee-edition-2026-12-11",
    "instagram": null,
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-11-30",
    "name": "Surulere Splash Party 2.0: Obleee Edition",
    "organiser": "Naija Splash Entertainment",
    "priceTiers": [
@@ -2614,7 +2389,7 @@
    ],
    "id": "the-frequency-3x-2026-12-11",
    "instagram": null,
-   "lastVerified": "2026-11-29",
+   "lastVerified": "2026-11-30",
    "name": "The Frequency 3X",
    "organiser": "3X Family",
    "priceTiers": [
@@ -2681,7 +2456,7 @@
     "Afro House"
    ],
    "id": "eko-beach-rave-2026-12-11",
-   "lastVerified": "2026-11-19",
+   "lastVerified": "2026-11-30",
    "name": "Eko Beach Rave & X Festival",
    "organiser": "ÉKÓ Casablanco / Team Sagacious / RAYDA",
    "priceTiers": [
@@ -2772,6 +2547,52 @@
   {
    "address": null,
    "ageLimit": null,
+   "area": "Lekki",
+   "changeLog": [
+    {
+     "date": "2026-11-30",
+     "description": "Listed — AFROSTARS All Black Party at Westside Beach Resort & Hotel, Lekki, featuring DJ Klemzy, 8 PM till dawn. Advance ₦10,000."
+    }
+   ],
+   "date": "2026-12-12",
+   "description": "AFROSTARS’ All Black Party at Westside Beach Resort & Hotel, Lekki, featuring DJ Klemzy, 8 PM till dawn. Advance ₦10,000 with free drinks and props, ₦15,000 at the gate. All black dress code.",
+   "djs": [
+    "DJ Klemzy"
+   ],
+   "doorsTime": "8 PM",
+   "endDate": null,
+   "eventType": "club",
+   "flyerDetailImageUrl": "https://raw.githubusercontent.com/fabat01/ravewatchlagos-data/main/images/posters/9b76615357d50ac5032a1a6f148ec1c999aa37b9da5b33433d7627799da690ed-detail.webp",
+   "flyerImageUrl": null,
+   "genres": [],
+   "id": "afrostars-all-black-party-2026-12-12",
+   "lastVerified": "2026-11-30",
+   "name": "AFROSTARS All Black Party",
+   "organiser": "Afrostars",
+   "priceTiers": [
+    {
+     "name": "Advance",
+     "note": "incl. free drinks + props",
+     "priceNaira": 10000
+    },
+    {
+     "name": "Gate",
+     "priceNaira": 15000
+    }
+   ],
+   "series": null,
+   "sourceLinks": [
+    "https://jubilq.com/e/6fab63a1-56cd-4ded-8e48-1ed0a1d25039"
+   ],
+   "ticketLink": "https://jubilq.com/e/6fab63a1-56cd-4ded-8e48-1ed0a1d25039",
+   "ticketNote": "Tickets on sale on Jubilq — Advance ₦10,000 (free drinks and props), ₦15,000 at the gate. Advance sales close Dec 10.",
+   "ticketStatus": "ticketsOnSale",
+   "unprovenPromoter": false,
+   "venueName": "Westside Beach Resort & Hotel"
+  },
+  {
+   "address": null,
+   "ageLimit": null,
    "area": "Victoria Island",
    "changeLog": [
     {
@@ -2789,7 +2610,7 @@
     "R&B"
    ],
    "id": "all-about-rb-all-i-want-for-christmas-is-you-2026-12-12",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-11-30",
    "name": "All About R&B – All I Want For Christmas Is You",
    "organiser": "ALL ABOUT RNB",
    "priceTiers": [
@@ -2833,7 +2654,7 @@
    "genres": [],
    "id": "all-white-affairs-2026-12-12",
    "instagram": null,
-   "lastVerified": "2026-11-22",
+   "lastVerified": "2026-11-30",
    "name": "All White Affairs",
    "organiser": "Astrovibe Lagos x Elite Ravers",
    "priceTiers": [
@@ -2891,7 +2712,7 @@
    "flyerImageUrl": null,
    "genres": [],
    "id": "colour-rave-fest-2026-2026-12-12",
-   "lastVerified": "2026-11-27",
+   "lastVerified": "2026-11-30",
    "name": "Colour Rave Fest 2026",
    "organiser": "Unknown organiser",
    "priceTiers": [
@@ -2924,6 +2745,56 @@
    "venueName": "B Play Arena"
   },
   {
+   "address": "7/8 Zatem Hotel, close by Beckley Estate, Abule Egba, Lagos",
+   "ageLimit": null,
+   "area": "Abule Egba",
+   "changeLog": [
+    {
+     "date": "2026-11-30",
+     "description": "Listed — DRENCH FEST (the baptism) at M-Square Hotel, Abule Egba, 9 PM till dawn. Tickets from ₦5,000."
+    }
+   ],
+   "date": "2026-12-12",
+   "description": "DRENCH FEST (the baptism) — Epic Groove’s pool party with non-stop DJ sets, Afrobeats, Afro house and Mara, at M-Square Hotel, Abule Egba, 9 PM till dawn. Pool and water guns.",
+   "doorsTime": "9 PM",
+   "endDate": null,
+   "eventType": "rave",
+   "flyerDetailImageUrl": "https://raw.githubusercontent.com/fabat01/ravewatchlagos-data/main/images/posters/a52dd5b6d57ae4dc4bdfc01f0034a59d4ea5898abc3f454ac8d7640a82da9743-detail.webp",
+   "flyerImageUrl": null,
+   "genres": [
+    "Afrobeats",
+    "Afro House",
+    "Mara"
+   ],
+   "id": "drench-fest-the-baptism-2026-12-12",
+   "lastVerified": "2026-11-30",
+   "name": "DRENCH FEST (the baptism)",
+   "organiser": "Epic Groove",
+   "priceTiers": [
+    {
+     "name": "Early Bird",
+     "priceNaira": 5000
+    },
+    {
+     "name": "Late Bird",
+     "priceNaira": 7000
+    },
+    {
+     "name": "Group of 5",
+     "priceNaira": 30000
+    }
+   ],
+   "series": null,
+   "sourceLinks": [
+    "https://www.eventporte.com/event-details/drenchfest"
+   ],
+   "ticketLink": "https://www.eventporte.com/event-details/drenchfest",
+   "ticketNote": "Tickets on sale on EventPorte — Early Bird ₦5,000, Late Bird ₦7,000, group of 5 ₦30,000. Non-stop DJ sets with a pool and water guns, 9 PM till dawn.",
+   "ticketStatus": "ticketsOnSale",
+   "unprovenPromoter": false,
+   "venueName": "M-Square Hotel"
+  },
+  {
    "address": null,
    "ageLimit": null,
    "area": "Lekki",
@@ -2952,7 +2823,7 @@
     "Electronic"
    ],
    "id": "factory-reset-04-secret-santa-2026-12-12",
-   "lastVerified": "2026-11-27",
+   "lastVerified": "2026-11-30",
    "name": "Factory Reset 04: Secret Santa",
    "organiser": "Vibesfactory Creative Collective",
    "priceTiers": [
@@ -2997,7 +2868,7 @@
    "flyerDetailImageUrl": "https://raw.githubusercontent.com/fabat01/ravewatchlagos-data/main/images/posters/a84f21280deb72c2fb008cd5cc1c4148c16e06a827e46dfd77fa74061d160970-detail.webp",
    "genres": [],
    "id": "holys-yard-silent-headphones-jersey-night-2026-12-12",
-   "lastVerified": "2026-11-29",
+   "lastVerified": "2026-11-30",
    "name": "Holy's Yard: Silent Headphones and Jersey Night",
    "organiser": "Holy's Yard",
    "priceTiers": [
@@ -3046,7 +2917,7 @@
    "flyerDetailImageUrl": "https://raw.githubusercontent.com/fabat01/ravewatchlagos-data/main/images/posters/3ee9dc37a181a87610fb238becfadedd5d01402a984f1c2f292ae0518dfd30c7-detail.webp",
    "genres": [],
    "id": "insatiable-chapter-v-rave-2026-12-12",
-   "lastVerified": "2026-11-27",
+   "lastVerified": "2026-11-30",
    "name": "Insatiable: Chapter V Rave",
    "organiser": "Ranfire Konnect and Lagosboy Omo Eko",
    "priceTiers": [
@@ -3085,7 +2956,7 @@
    "flyerDetailImageUrl": "https://raw.githubusercontent.com/fabat01/ravewatchlagos-data/main/images/posters/d2b8186f51ee7a1ca6eeff55085158c6f6ee6420d6a738e97aec9ce27e565029-detail.webp",
    "genres": [],
    "id": "one-shot-no-second-chances-2026-12-12",
-   "lastVerified": "2026-11-27",
+   "lastVerified": "2026-11-30",
    "name": "One Shot: No Second Chances",
    "organiser": "Ayinla, Tiaa and Fayv",
    "priceTiers": [
@@ -3144,7 +3015,7 @@
     "Deep House"
    ],
    "id": "vybe-tribe-2026-12-12",
-   "lastVerified": "2026-11-27",
+   "lastVerified": "2026-11-30",
    "name": "Vybe Tribe",
    "organiser": "Unknown organiser",
    "priceTiers": [
@@ -3199,7 +3070,7 @@
    "flyerImageUrl": null,
    "genres": [],
    "id": "white-tide-december-beach-party-2026-12-12",
-   "lastVerified": "2026-11-27",
+   "lastVerified": "2026-11-30",
    "name": "White Tide: The December Beach Party",
    "organiser": "OAE Consults",
    "priceTiers": [
@@ -3338,7 +3209,7 @@
    "flyerImageUrl": null,
    "genres": [],
    "id": "rave-with-rina-2-2026-12-12",
-   "lastVerified": "2026-11-29",
+   "lastVerified": "2026-11-30",
    "name": "RAVE WITH RINA 2.0",
    "organiser": "Rina Boy",
    "priceTiers": [
@@ -3418,7 +3289,7 @@
    "flyerImageUrl": null,
    "genres": [],
    "id": "fantasy-after-dark-2026-12-12",
-   "lastVerified": "2026-11-19",
+   "lastVerified": "2026-11-30",
    "name": "S.B.U — The Pool Party Edition",
    "organiser": "Unknown organiser",
    "priceTiers": [
@@ -3506,7 +3377,7 @@
    "flyerImageUrl": null,
    "genres": [],
    "id": "sage-city-water-city-detty-december-rave-2026-12-12",
-   "lastVerified": "2026-11-27",
+   "lastVerified": "2026-11-30",
    "name": "Sage City Water City Detty December Rave",
    "organiser": "The Party House",
    "priceTiers": [
@@ -3686,7 +3557,7 @@
    "instagram": {
     "organiser": "@afrovibesafrica"
    },
-   "lastVerified": "2026-11-27",
+   "lastVerified": "2026-11-30",
    "name": "The W's Fest — No Ls, Just Ws",
    "organiser": "BluePeak Talent & Event",
    "priceTiers": [
@@ -3844,7 +3715,7 @@
     "House"
    ],
    "id": "bpm-ctrl-avant-garde-2026-12-12",
-   "lastVerified": "2026-11-25",
+   "lastVerified": "2026-11-30",
    "name": "BPM CTRL Avant Garde",
    "organiser": "BPM CTRL",
    "priceTiers": [
@@ -3893,7 +3764,7 @@
      "DJ Cente": "@djcenteliba1"
     }
    },
-   "lastVerified": "2026-11-27",
+   "lastVerified": "2026-11-30",
    "name": "Cente's Pool Party: Detty December Edition",
    "organiser": "DJ Cente",
    "priceTiers": [
@@ -3946,7 +3817,7 @@
     "Afrobeats"
    ],
    "id": "flygerian-clubhouse-beach-house-edition-2026-12-13",
-   "lastVerified": "2026-11-29",
+   "lastVerified": "2026-11-30",
    "name": "Flygerian Clubhouse: Beach House Edition",
    "organiser": "Flygerian Clubhouse",
    "priceTiers": [
@@ -3997,7 +3868,7 @@
    "flyerDetailImageUrl": "https://raw.githubusercontent.com/fabat01/ravewatchlagos-data/main/images/posters/9632fab9416380fdf7ecf036569c9ba95d77a3a18243938a0f7b3793d3735b2c-detail.webp",
    "genres": [],
    "id": "the-backyard-party-2026-12-13",
-   "lastVerified": "2026-11-27",
+   "lastVerified": "2026-11-30",
    "name": "The Backyard Party",
    "organiser": "DJ Starface",
    "priceTiers": [
@@ -4043,7 +3914,7 @@
    "flyerImageUrl": null,
    "genres": [],
    "id": "beyond-the-waves-boozebuddy-all-white-boat-cruise-3-2026-12-13",
-   "lastVerified": "2026-11-16",
+   "lastVerified": "2026-11-30",
    "name": "BEYOND THE WAVES — BoozeBuddy All-White Boat Cruise 3",
    "organiser": "BoozeBuddy Events",
    "priceTiers": [
@@ -4122,7 +3993,7 @@
    "flyerImageUrl": null,
    "genres": [],
    "id": "ms-dsf-friends-lagos-litmas-rave-2026-12-13",
-   "lastVerified": "2026-11-27",
+   "lastVerified": "2026-11-30",
    "name": "Ms DSF & Friends: Lagos LITmas Rave",
    "organiser": "BluePeak Talent & Event",
    "priceTiers": [
@@ -4273,7 +4144,7 @@
    "flyerImageUrl": null,
    "genres": [],
    "id": "antag-fest-lagos-2026-12-14",
-   "lastVerified": "2026-11-27",
+   "lastVerified": "2026-11-30",
    "name": "ANTAG FEST LAGOS",
    "organiser": "BluePeak Talent & Event",
    "priceTiers": [
@@ -4347,7 +4218,7 @@
    "flyerImageUrl": null,
    "genres": [],
    "id": "aqua-night-vol-1-2026-12-15",
-   "lastVerified": "2026-11-27",
+   "lastVerified": "2026-11-30",
    "name": "Aqua Night Vol 1",
    "organiser": "TOAT",
    "priceTiers": [
@@ -4441,7 +4312,7 @@
    "instagram": {
     "organiser": "@blachausng"
    },
-   "lastVerified": "2026-11-27",
+   "lastVerified": "2026-11-30",
    "name": "Blac Haus: The Frequency",
    "organiser": "Blac Haus",
    "priceTiers": [
@@ -4585,7 +4456,7 @@
     "Afro House"
    ],
    "id": "cloudd-into-the-blue-vol-001-2026-12-16",
-   "lastVerified": "2026-11-29",
+   "lastVerified": "2026-11-30",
    "name": "CLOUDD — Into The Blue",
    "organiser": "CLOUDD",
    "priceTiers": [
@@ -4610,6 +4481,60 @@
    "venueName": "Amah Studios"
   },
   {
+   "address": "Water Corporation Road, Oniru",
+   "ageLimit": null,
+   "area": "Oniru",
+   "changeLog": [
+    {
+     "date": "2026-11-30",
+     "description": "Listed — DJ Consequence hosts The Vibe of the Year at Queens Park Event Center, Oniru, 9 PM–4 AM. Tickets from ₦10,000."
+    }
+   ],
+   "date": "2026-12-16",
+   "description": "DJ Consequence hosts The Vibe of the Year — a carnival night at Queens Park Event Center, Oniru, 9 PM–4 AM.",
+   "djs": [
+    "DJ Consequence"
+   ],
+   "doorsTime": "9 PM",
+   "endDate": null,
+   "eventType": "club",
+   "flyerDetailImageUrl": "https://raw.githubusercontent.com/fabat01/ravewatchlagos-data/main/images/posters/ac192ec48d22e17006612404d5e531f22ce6700ddb42c5d98114bccddd95a64b-detail.webp",
+   "flyerImageUrl": null,
+   "genres": [],
+   "id": "dj-consequence-the-vibe-of-the-year-2026-12-16",
+   "lastVerified": "2026-11-30",
+   "name": "DJ Consequence — The Vibe of the Year",
+   "organiser": "Unknown organiser",
+   "priceTiers": [
+    {
+     "name": "The Chaos Crew (GA)",
+     "priceNaira": 10000
+    },
+    {
+     "name": "The Mischief Trio (Group of 3)",
+     "priceNaira": 25000
+    },
+    {
+     "name": "The Carnival Kings (Stage Access)",
+     "priceNaira": 30000
+    },
+    {
+     "name": "The Carnival Cartel (Group of 5)",
+     "priceNaira": 45000
+    }
+   ],
+   "series": null,
+   "sourceLinks": [
+    "https://myaccessplug.com/events/the-vibe-of-the-year",
+    "https://thehubvinchy.com/detty-december.html"
+   ],
+   "ticketLink": "https://myaccessplug.com/events/the-vibe-of-the-year",
+   "ticketNote": "Tickets on sale on MyAccessPlug — The Chaos Crew ₦10,000, group of 3 ₦25,000, stage access ₦30,000, group of 5 ₦45,000; tables from ₦500,000.",
+   "ticketStatus": "ticketsOnSale",
+   "unprovenPromoter": false,
+   "venueName": "Queens Park Event Center"
+  },
+  {
    "address": "Landmark Towers, Victoria Island",
    "ageLimit": null,
    "area": "Victoria Island",
@@ -4630,7 +4555,7 @@
    "genres": [],
    "id": "party-with-the-big-teju-the-transit-2026-12-16",
    "instagram": null,
-   "lastVerified": "2026-11-27",
+   "lastVerified": "2026-11-30",
    "name": "Party With The Big Teju: The Transit",
    "organiser": "Unknown organiser",
    "priceTiers": [
@@ -4670,7 +4595,7 @@
     "Afrobeats"
    ],
    "id": "soycity-party-the-homecoming-2026-12-17",
-   "lastVerified": "2026-11-29",
+   "lastVerified": "2026-11-30",
    "name": "Soycity Party – The Homecoming",
    "organiser": "Soycity Party",
    "priceTiers": [
@@ -4800,7 +4725,7 @@
    ],
    "id": "decembizzy-the-party-2026-12-18",
    "instagram": null,
-   "lastVerified": "2026-11-27",
+   "lastVerified": "2026-11-30",
    "name": "Decembizzy: The Party",
    "organiser": "Blaze PR",
    "priceTiers": [
@@ -4839,7 +4764,7 @@
    "flyerImageUrl": null,
    "genres": [],
    "id": "decembreezy-2026-12-18",
-   "lastVerified": "2026-11-27",
+   "lastVerified": "2026-11-30",
    "name": "Decembreezy",
    "organiser": "Motion Boiz",
    "priceTiers": [
@@ -4898,7 +4823,7 @@
     "Afro Tech"
    ],
    "id": "mutual-friends-second-mix-2026-12-18",
-   "lastVerified": "2026-11-22",
+   "lastVerified": "2026-11-30",
    "name": "Mutual Friends; Second Mix",
    "organiser": "Luke Engine Limited x Mutual Friends",
    "priceTiers": [
@@ -4975,7 +4900,7 @@
     "Afrobeats"
    ],
    "id": "street-takeoff-islambo-homecoming-2026-12-18",
-   "lastVerified": "2026-11-27",
+   "lastVerified": "2026-11-30",
    "name": "Street Takeoff: Islambo Homecoming",
    "organiser": "Islambo",
    "priceTiers": [
@@ -5019,7 +4944,7 @@
    "genres": [],
    "id": "time-capsule-by-smile-fest-2026-12-18",
    "instagram": null,
-   "lastVerified": "2026-11-27",
+   "lastVerified": "2026-11-30",
    "name": "Time Capsule by Smile Fest",
    "organiser": "Smile Fest",
    "priceTiers": [
@@ -5076,7 +5001,7 @@
    "genres": [],
    "id": "wale-and-co-lagos-2026-12-18",
    "instagram": null,
-   "lastVerified": "2026-11-27",
+   "lastVerified": "2026-11-30",
    "name": "Wale and Co Lagos",
    "organiser": "Wale and Co",
    "priceTiers": [
@@ -5144,7 +5069,7 @@
     "House"
    ],
    "id": "detty-december-fest-passes-2026-12-18",
-   "lastVerified": "2026-11-29",
+   "lastVerified": "2026-11-30",
    "name": "Detty December Fest 2026 — Festival Passes",
    "organiser": "Livespot360 / Detty December Fest",
    "priceTiers": [
@@ -5229,7 +5154,7 @@
     "Hip Hop"
    ],
    "id": "abesan-soundwave-ii-2026-12-19",
-   "lastVerified": "2026-11-29",
+   "lastVerified": "2026-11-30",
    "name": "Abesan Soundwave II",
    "organiser": "Pappy's Corner",
    "priceTiers": [
@@ -5279,7 +5204,7 @@
    "flyerImageUrl": null,
    "genres": [],
    "id": "aqua-rave-by-tourfrik-2026-12-19",
-   "lastVerified": "2026-11-27",
+   "lastVerified": "2026-11-30",
    "name": "Aqua Rave by Tourfrik",
    "organiser": "Tourfrik",
    "priceTiers": [
@@ -5316,6 +5241,55 @@
    "venueName": "Rosh Beach Resort"
   },
   {
+   "address": "No 5 Harold Shodipo Crescent, Ikeja GRA",
+   "ageLimit": null,
+   "area": "Ikeja GRA",
+   "changeLog": [
+    {
+     "date": "2026-11-30",
+     "description": "Listed — CHOWDOWN Hot & Spicy 2.0, a street rave experience in Ikeja GRA with DJ Titanium, from 4 PM. Tickets from ₦5,615."
+    }
+   ],
+   "date": "2026-12-19",
+   "description": "CHOWDOWN Hot & Spicy 2.0 — a full-on street rave experience in Ikeja GRA with live DJ sets from DJ Titanium, hot & spicy food and street-food competitions, from 4 PM.",
+   "djs": [
+    "DJ Titanium"
+   ],
+   "doorsTime": "4 PM",
+   "endDate": null,
+   "eventType": "club",
+   "flyerDetailImageUrl": "https://raw.githubusercontent.com/fabat01/ravewatchlagos-data/main/images/posters/43975d9ef036b48ac92f3bacbbf6d0565ff21958d4b6485eb6bc6e5657595e94-detail.webp",
+   "flyerImageUrl": null,
+   "genres": [],
+   "id": "chowdown-hot-and-spicy-2-0-2026-12-19",
+   "lastVerified": "2026-11-30",
+   "name": "CHOWDOWN HOT & SPICY 2.0",
+   "organiser": "Oriri Ndu",
+   "priceTiers": [
+    {
+     "name": "Student",
+     "priceNaira": 5615
+    },
+    {
+     "name": "General Admission",
+     "priceNaira": 11070
+    },
+    {
+     "name": "VIP",
+     "priceNaira": 54710
+    }
+   ],
+   "series": null,
+   "sourceLinks": [
+    "https://thepartycompany.ng/index.php?event=chowdown-hot-spicy"
+   ],
+   "ticketLink": "https://thepartycompany.ng/index.php?event=chowdown-hot-spicy",
+   "ticketNote": "Tickets on sale on ThePartyCompany — Student ₦5,615, General Admission ₦11,070, VIP ₦54,710. Live DJ sets and hot & spicy street food from 4 PM.",
+   "ticketStatus": "ticketsOnSale",
+   "unprovenPromoter": false,
+   "venueName": null
+  },
+  {
    "address": null,
    "ageLimit": null,
    "area": "Lekki",
@@ -5346,7 +5320,7 @@
     "Amapiano"
    ],
    "id": "dance-eko-festival-2026-2026-12-19",
-   "lastVerified": "2026-11-29",
+   "lastVerified": "2026-11-30",
    "name": "Dance Eko Festival 2026",
    "organiser": "KVLT WRLD",
    "priceTiers": [
@@ -5448,7 +5422,7 @@
    "flyerImageUrl": null,
    "genres": [],
    "id": "district-x-2026-12-19",
-   "lastVerified": "2026-11-21",
+   "lastVerified": "2026-11-30",
    "name": "District X",
    "organiser": "NTK",
    "priceTiers": [
@@ -5492,7 +5466,7 @@
    "flyerDetailImageUrl": "https://raw.githubusercontent.com/fabat01/ravewatchlagos-data/main/images/posters/ecf97a0ad51a9262834d26aeac9e21f03020fd29c79fc25055523c21350453a4-detail.webp",
    "genres": [],
    "id": "fws-rave-party-2026-12-19",
-   "lastVerified": "2026-11-27",
+   "lastVerified": "2026-11-30",
    "name": "FWS RAVE PARTY",
    "organiser": "Unknown organiser",
    "priceTiers": [
@@ -5543,6 +5517,10 @@
     {
      "date": "2026-11-17",
      "description": "A Splash table for 1 guest (₦30,000) is now listed."
+    },
+    {
+     "date": "2026-11-30",
+     "description": "Ticket note updated — all-days passes only; no day-only tickets for Saturday 19 December."
     }
    ],
    "date": "2026-12-19",
@@ -5554,7 +5532,7 @@
    "flyerImageUrl": null,
    "genres": [],
    "id": "float-and-flex-2026-12-19",
-   "lastVerified": "2026-11-22",
+   "lastVerified": "2026-11-30",
    "name": "Float and Flex",
    "organiser": "YBMM ENTERTAINMENT",
    "priceTiers": [
@@ -5584,10 +5562,50 @@
     "https://tix.dot360.co/event/float-and-flex"
    ],
    "ticketLink": "https://tix.dot360.co/event/float-and-flex",
-   "ticketNote": "Tickets from ₦30,000. Tables by request via the concierge. The exact venue is private — details go to ticket holders.",
+   "ticketNote": "Tickets from ₦30,000. All-days passes only — no day-only tickets for Saturday 19 December. Tables by request via the concierge. The exact venue is private — details go to ticket holders.",
    "ticketStatus": "ticketsOnSale",
    "unprovenPromoter": false,
    "venueName": null
+  },
+  {
+   "address": "256 Etim Inyang Crescent, Victoria Island",
+   "ageLimit": null,
+   "area": "Victoria Island",
+   "changeLog": [
+    {
+     "date": "2026-11-30",
+     "description": "Listed — Gidi Guys Get Waved at Bature Brewery, Victoria Island, 11 PM–4 AM. From ₦25,000."
+    }
+   ],
+   "date": "2026-12-19",
+   "description": "Gidi Guys Get Waved — a Detty December link-up at Bature Brewery, Victoria Island, with DJs and special guests, 11 PM–4 AM. From ₦25,000.",
+   "doorsTime": "11 PM",
+   "endDate": null,
+   "eventType": "club",
+   "flyerDetailImageUrl": "https://raw.githubusercontent.com/fabat01/ravewatchlagos-data/main/images/posters/fd3d56b2f70110741b2187dd3eafe75d80fcbdfecb151284a46da6fa69b55871-detail.webp",
+   "flyerImageUrl": null,
+   "genres": [],
+   "id": "gidi-guys-get-waved-2026-12-19",
+   "lastVerified": "2026-11-30",
+   "name": "Gidi Guys Get Waved",
+   "organiser": "Unknown organiser",
+   "priceTiers": [
+    {
+     "name": "Entry",
+     "note": "from",
+     "priceNaira": 25000
+    }
+   ],
+   "series": null,
+   "sourceLinks": [
+    "https://exa.theexhibit.co/events/GGGW-2026-iynf3bomq",
+    "https://exa.theexhibit.co/events"
+   ],
+   "ticketLink": "https://exa.theexhibit.co/events/GGGW-2026-iynf3bomq",
+   "ticketNote": "Tickets on sale on EXA — from ₦25,000. DJs and special guests, 11 PM–4 AM.",
+   "ticketStatus": "ticketsOnSale",
+   "unprovenPromoter": false,
+   "venueName": "Bature Brewery"
   },
   {
    "address": "Opposite Jay Hotel, Eputu, Ibeju-Lekki",
@@ -5677,7 +5695,7 @@
     "Afro House"
    ],
    "id": "pm2am-x-afrofete-tropicana-homecoming-2026-12-19",
-   "lastVerified": "2026-11-29",
+   "lastVerified": "2026-11-30",
    "name": "PM2AM x Afrofete: Tropicana Homecoming",
    "organiser": "PM2AM x Afrofete",
    "priceTiers": [
@@ -5726,7 +5744,7 @@
     "Afrobeats"
    ],
    "id": "pool-party-at-presken-hotel-2026-12-19",
-   "lastVerified": "2026-11-27",
+   "lastVerified": "2026-11-30",
    "name": "Pool Party at Presken Hotel",
    "organiser": "Mike Gold",
    "priceTiers": [
@@ -5769,7 +5787,7 @@
    "flyerImageUrl": null,
    "genres": [],
    "id": "purple-tape-party-2026-12-19",
-   "lastVerified": "2026-11-27",
+   "lastVerified": "2026-11-30",
    "name": "Purple Tape Party",
    "organiser": "Unknown organiser",
    "priceTiers": [
@@ -5826,7 +5844,7 @@
     "Afro House"
    ],
    "id": "sand-and-sea-2-0-escape-to-ilashe-2026-12-19",
-   "lastVerified": "2026-11-21",
+   "lastVerified": "2026-11-30",
    "name": "Sand & Sea 2.0: Escape to Ilashe",
    "organiser": "TPP",
    "priceTiers": [
@@ -5985,7 +6003,7 @@
     "Electronic"
    ],
    "id": "roadblock-2026-2026-12-19",
-   "lastVerified": "2026-11-19",
+   "lastVerified": "2026-11-30",
    "name": "Roadblock 2026",
    "organiser": "Oracle Experience",
    "priceTiers": [
@@ -6076,7 +6094,7 @@
     "Electronic"
    ],
    "id": "this-is-me-2026-12-19",
-   "lastVerified": "2026-11-29",
+   "lastVerified": "2026-11-30",
    "name": "THIS IS ME",
    "organiser": "M:E Entertainment",
    "priceTiers": [
@@ -6128,7 +6146,7 @@
    "flyerImageUrl": null,
    "genres": [],
    "id": "dance-and-go-home-x-westway-one-night-in-lagos-2026-12-20",
-   "lastVerified": "2026-11-22",
+   "lastVerified": "2026-11-30",
    "name": "Dance and Go Home x Westway: One Night in Lagos",
    "organiser": "Dance and Go Home x Westway",
    "priceTiers": [
@@ -6181,7 +6199,7 @@
     "R&B"
    ],
    "id": "jerk-x-jollof-2026-12-20",
-   "lastVerified": "2026-11-23",
+   "lastVerified": "2026-11-30",
    "name": "Jerk x Jollof",
    "organiser": "Jerk x Jollof",
    "priceTiers": [
@@ -6224,7 +6242,7 @@
    "flyerImageUrl": null,
    "genres": [],
    "id": "kickback-at-sundown-with-smallz-2026-12-20",
-   "lastVerified": "2026-11-27",
+   "lastVerified": "2026-11-30",
    "name": "Kickback At Sundown With Smallz",
    "organiser": "SmallzTheDJ",
    "priceTiers": [
@@ -6266,7 +6284,7 @@
    "flyerImageUrl": null,
    "genres": [],
    "id": "next-chapter-launch-party-2026-12-20",
-   "lastVerified": "2026-11-27",
+   "lastVerified": "2026-11-30",
    "name": "Next Chapter Launch Party",
    "organiser": "Next Chapter",
    "priceTiers": [
@@ -6312,7 +6330,7 @@
    "flyerImageUrl": null,
    "genres": [],
    "id": "positive-vibes-only-lagos-2026-12-20",
-   "lastVerified": "2026-11-22",
+   "lastVerified": "2026-11-30",
    "name": "Positive Vibes Only: Lagos",
    "organiser": "Faaji Nights",
    "priceTiers": [
@@ -6447,7 +6465,7 @@
     "Afro House"
    ],
    "id": "eko-groove-2026-12-20",
-   "lastVerified": "2026-11-29",
+   "lastVerified": "2026-11-30",
    "name": "Èkó Groove: SPINALL",
    "organiser": "Èkó Groove",
    "priceTiers": [
@@ -6588,7 +6606,7 @@
    "flyerImageUrl": null,
    "genres": [],
    "id": "beach-rave-with-expensive-dj-jayboi-2026-12-20",
-   "lastVerified": "2026-11-27",
+   "lastVerified": "2026-11-30",
    "name": "BEACH RAVE With EXPENSIVE DJ JAYBOI",
    "organiser": "BluePeak Talent & Event",
    "priceTiers": [
@@ -6732,7 +6750,7 @@
    "flyerImageUrl": null,
    "genres": [],
    "id": "rave-with-salt-after-dark-2026-12-21",
-   "lastVerified": "2026-11-27",
+   "lastVerified": "2026-11-30",
    "name": "Rave With Salt: After Dark",
    "organiser": "Seasoned With Salt",
    "priceTiers": [
@@ -6785,7 +6803,7 @@
    "flyerImageUrl": null,
    "genres": [],
    "id": "the-silent-takeover-2026-12-21",
-   "lastVerified": "2026-11-27",
+   "lastVerified": "2026-11-30",
    "name": "The Silent Takeover",
    "organiser": "Unknown organiser",
    "priceTiers": [
@@ -6843,7 +6861,7 @@
     "Amapiano"
    ],
    "id": "outside-fest-mainland-invasion-2026-12-22",
-   "lastVerified": "2026-11-27",
+   "lastVerified": "2026-11-30",
    "name": "Outside Fest: Mainland Invasion",
    "organiser": "Haaland Ent x Palash Ent",
    "priceTiers": [
@@ -6916,7 +6934,7 @@
    "flyerImageUrl": null,
    "genres": [],
    "id": "cultur-fm-lagos-2026-12-23",
-   "lastVerified": "2026-11-25",
+   "lastVerified": "2026-11-30",
    "name": "CULTUR FM Lagos 2026",
    "organiser": "CULTUR FM",
    "priceTiers": [
@@ -6993,7 +7011,7 @@
    "flyerImageUrl": null,
    "genres": [],
    "id": "pm2am-x-afroverified-sweet-n-reckless-2026-12-23",
-   "lastVerified": "2026-11-27",
+   "lastVerified": "2026-11-30",
    "name": "PM2AM x Afroverified: Sweet and Reckless",
    "organiser": "PM2AM",
    "priceTiers": [
@@ -7214,7 +7232,7 @@
     "Afrobeats"
    ],
    "id": "detty-dj-tunez-2026-12-24",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-11-30",
    "name": "DJ Tunez & Friends: Christmas Eve Special",
    "organiser": "Livespot360 (Detty December Fest)",
    "priceTiers": [
@@ -7516,7 +7534,7 @@
     "Amapiano"
    ],
    "id": "experience-louiso-boxing-day-edition-2026-12-26",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-11-30",
    "name": "Experience Louiso: Boxing Day Edition",
    "organiser": "WavesbyLouiso",
    "priceTiers": [
@@ -7613,7 +7631,7 @@
    "venueName": "Villa Rica Private Beach Hotel"
   },
   {
-   "address": "6 Olu Fagbemi Ave, Oke Ado, Alagbado, Lagos",
+   "address": "6 Olu Fagbemi Ave, Oke Ado, Alagbado, Lagos 102213",
    "ageLimit": "18+",
    "area": "Alagbado",
    "changeLog": [
@@ -7624,10 +7642,14 @@
     {
      "date": "2026-11-25",
      "description": "Area corrected — Alagbado."
+    },
+    {
+     "date": "2026-11-30",
+     "description": "Venue announced: 6 Olu Fagbemi Ave, Oke Ado, Alagbado. Organiser corrected to Private Room Entertainment."
     }
    ],
    "date": "2026-12-26",
-   "description": "Jersey Party Till 4:30 Experience 1.0 — a jersey-themed party with DJs billed, 9 PM till 4:30 AM. Venue undisclosed.",
+   "description": "Jersey Party Till 4:30 Experience 1.0 — a jersey-themed party with DJs billed, 9 PM till 4:30 AM at 6 Olu Fagbemi Ave, Oke Ado, Alagbado.",
    "doorsTime": "9 PM",
    "endDate": null,
    "eventType": "club",
@@ -7635,9 +7657,9 @@
    "flyerImageUrl": null,
    "genres": [],
    "id": "jersey-party-till-4-30-experience-1-0-2026-12-26",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-11-30",
    "name": "Jersey Party Till 4:30 Experience 1.0",
-   "organiser": "KM/Sweetbois Entertainment",
+   "organiser": "PRIVATE ROOM ENTERTAINMENT",
    "priceTiers": [
     {
      "name": "General ladies",
@@ -7662,10 +7684,10 @@
     "https://www.sellenda.com.ng/events/jersey-party-till-430-experience-10"
    ],
    "ticketLink": "https://www.sellenda.com.ng/events/jersey-party-till-430-experience-10",
-   "ticketNote": "Tickets on sale on Sellenda — Ladies free, Regular guys ₦3,000, VIP ₦30,000, VVIP ₦70,000. Venue undisclosed — check the listing for updates. 18+, 9 PM till 4:30 AM.",
+   "ticketNote": "Tickets on sale on Sellenda — Ladies free, Regular guys ₦3,000, VIP ₦30,000, VVIP ₦70,000. 18+, 9 PM till 4:30 AM at 6 Olu Fagbemi Ave, Oke Ado, Alagbado.",
    "ticketStatus": "ticketsOnSale",
    "unprovenPromoter": false,
-   "venueName": "Undisclosed venue"
+   "venueName": "6 Olu Fagbemi Ave, Oke Ado"
   },
   {
    "address": "Tarkwa Bay Beach",
@@ -7688,7 +7710,7 @@
     "Electronic"
    ],
    "id": "lagos-crypto-party-2026-12-26",
-   "lastVerified": "2026-11-17",
+   "lastVerified": "2026-11-30",
    "name": "Lagos Crypto Party",
    "organiser": "Unknown organiser",
    "priceTiers": [
@@ -7811,7 +7833,7 @@
    "flyerImageUrl": null,
    "genres": [],
    "id": "lasolas-x-sugar-daddy-of-lagos-water-gun-party-2-0-2026-12-26",
-   "lastVerified": "2026-11-27",
+   "lastVerified": "2026-11-30",
    "name": "Lasolas x Sugar Daddy of Lagos: Water Gun Party 2.0",
    "organiser": "Lasolas",
    "priceTiers": [
@@ -7880,7 +7902,7 @@
     "Afro Tech"
    ],
    "id": "sweatitout-xxxxx-2026-12-26",
-   "lastVerified": "2026-11-25",
+   "lastVerified": "2026-11-30",
    "name": "SWEATITOUT XXXXX",
    "organiser": "Sweat It Out Lagos",
    "priceTiers": [
@@ -7928,7 +7950,7 @@
    ],
    "id": "ttp-and-friends-no-rules-2026-12-26",
    "instagram": null,
-   "lastVerified": "2026-11-29",
+   "lastVerified": "2026-11-30",
    "name": "TTP and Friends: No Rules",
    "organiser": "TTP & Friends",
    "priceTiers": [
@@ -7992,7 +8014,7 @@
    "flyerDetailImageUrl": "https://raw.githubusercontent.com/fabat01/ravewatchlagos-data/main/images/posters/ac6237ff81879725db5dc92e03acf31edfd7b767eb985cace2bab2b824ed0138-detail.webp",
    "genres": [],
    "id": "the-tidal-experience-water-splash-invasion-2026-12-26",
-   "lastVerified": "2026-11-27",
+   "lastVerified": "2026-11-30",
    "name": "The Tidal Experience – Water Splash Invasion",
    "organiser": "White Star Concept",
    "priceTiers": [
@@ -8028,7 +8050,7 @@
    "flyerImageUrl": null,
    "genres": [],
    "id": "white-night-from-dusk-to-daylight-2026-12-26",
-   "lastVerified": "2026-11-27",
+   "lastVerified": "2026-11-30",
    "name": "White Night: From Dusk to Daylight",
    "organiser": "Unknown organiser",
    "priceTiers": [
@@ -8090,7 +8112,7 @@
    "flyerImageUrl": null,
    "genres": [],
    "id": "detty-white-out-rave-2026-12-26",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-11-30",
    "name": "White Out Rave",
    "organiser": "Livespot360 (Detty December Fest)",
    "priceTiers": [
@@ -8230,7 +8252,7 @@
    "flyerDetailImageUrl": "https://raw.githubusercontent.com/fabat01/ravewatchlagos-data/main/images/posters/138ebfe714a7b225a1d99c134526df9f5cf588af89cf1f45cd881435d370bcfa-detail.webp",
    "genres": [],
    "id": "clash-of-the-djs-the-water-experience-2-0-2026-12-27",
-   "lastVerified": "2026-11-27",
+   "lastVerified": "2026-11-30",
    "name": "Clash of the DJs: The Water Experience 2.0",
    "organiser": "LinkedIn",
    "priceTiers": [
@@ -8280,7 +8302,7 @@
    "flyerImageUrl": null,
    "genres": [],
    "id": "eko-experience-with-dj-muller-2026-12-27",
-   "lastVerified": "2026-11-24",
+   "lastVerified": "2026-11-30",
    "name": "Eko Experience with DJ Muller",
    "organiser": "Team Space",
    "priceTiers": [
@@ -8350,7 +8372,7 @@
      "DJ Cora": "@DJCORAGBEWALO"
     }
    },
-   "lastVerified": "2026-11-29",
+   "lastVerified": "2026-11-30",
    "name": "Gbewalo Experience",
    "organiser": "DJ Cora",
    "priceTiers": [
@@ -8404,7 +8426,7 @@
    "flyerImageUrl": null,
    "genres": [],
    "id": "hood-jersey-party-2026-12-27",
-   "lastVerified": "2026-11-29",
+   "lastVerified": "2026-11-30",
    "name": "Hood Jersey Party",
    "organiser": "DJ Que",
    "priceTiers": [
@@ -8424,7 +8446,8 @@
     }
    ],
    "sourceLinks": [
-    "https://popouttickets.com/events/Jerseyparty"
+    "https://popouttickets.com/events/Jerseyparty",
+    "https://wetinuneed.com/event/parties/ojota/hood-jersey-party"
    ],
    "ticketLink": "https://popouttickets.com/events/Jerseyparty",
    "ticketNote": "Gate fee ₦5,000. Tables for 4 from ₦200,000 — call 07061542364 to book.",
@@ -8450,7 +8473,7 @@
    "flyerImageUrl": null,
    "genres": [],
    "id": "pm2am-the-finale-2026-12-27",
-   "lastVerified": "2026-11-27",
+   "lastVerified": "2026-11-30",
    "name": "PM2AM: The Finale",
    "organiser": "PM2AM",
    "priceTiers": [
@@ -8488,7 +8511,8 @@
    "series": "PM2AM",
    "sourceLinks": [
     "https://tix.africa/discover/pm2am-the-finale",
-    "https://www.jaiyetracker.com/event/pm2am-the-finale-1227"
+    "https://www.jaiyetracker.com/event/pm2am-the-finale-1227",
+    "https://wetinuneed.com/event/parties/victoria-island/pm2am-the-last-dance"
    ],
    "ticketLink": "https://tix.africa/discover/pm2am-the-finale",
    "ticketNote": "Tickets on sale on tix.africa — from ₦15,000. Pre-sale sold out. The closing PM2AM club night of the season — billed on the poster as The Last Dance.",
@@ -8514,7 +8538,7 @@
    "flyerImageUrl": null,
    "genres": [],
    "id": "ultimate-shore-experience-2026-12-27",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-11-30",
    "name": "Ultimate Shore Experience: Bonfire and Splash Rave",
    "organiser": "Breezy Ent",
    "priceTiers": [
@@ -8577,7 +8601,7 @@
     "Afro House"
    ],
    "id": "afro-sundown-oleku-rave-outside-2026-12-27",
-   "lastVerified": "2026-11-29",
+   "lastVerified": "2026-11-30",
    "name": "AFRO SUNDOWN × OLEKU RAVE PRESENT: OUTSIDE",
    "organiser": "AFRO SUNDOWN × OLEKU RAVE",
    "priceTiers": [
@@ -8630,7 +8654,7 @@
     "R&B"
    ],
    "id": "fallout-experience-world-tour-2026-12-27",
-   "lastVerified": "2026-11-27",
+   "lastVerified": "2026-11-30",
    "name": "Fallout Experience: World Tour",
    "organiser": "Unknown organiser",
    "priceTiers": [
@@ -8771,7 +8795,7 @@
    "followingCount": 0,
    "genres": [],
    "id": "ollydays-silent-rave-party-2026-12-28",
-   "lastVerified": "2026-11-27",
+   "lastVerified": "2026-11-30",
    "name": "Ollydays Silent Rave Party",
    "organiser": "Ollydays",
    "priceTiers": [
@@ -8827,7 +8851,7 @@
    "flyerImageUrl": null,
    "genres": [],
    "id": "club-53-first-event-2026-12-29",
-   "lastVerified": "2026-11-19",
+   "lastVerified": "2026-11-30",
    "name": "Club 53: First Event",
    "organiser": "Club 53",
    "priceTiers": [],
@@ -9022,7 +9046,7 @@
    "flyerImageUrl": null,
    "genres": [],
    "id": "ilashe-beach-fest-2026-12-30",
-   "lastVerified": "2026-11-27",
+   "lastVerified": "2026-11-30",
    "name": "Ilashe Beach Fest",
    "organiser": "BluePeak Talent & Event",
    "priceTiers": [
@@ -9069,7 +9093,7 @@
    "flyerImageUrl": null,
    "genres": [],
    "id": "uds-yacht-party-2026-12-30",
-   "lastVerified": "2026-11-20",
+   "lastVerified": "2026-11-30",
    "name": "UDS YACHT PARTY",
    "organiser": "Ugly Duck Society",
    "priceTiers": [
@@ -9124,7 +9148,7 @@
    "flyerImageUrl": null,
    "genres": [],
    "id": "dark-mask-rave-2026-12-31",
-   "lastVerified": "2026-11-25",
+   "lastVerified": "2026-11-30",
    "name": "Dark & Mask Rave",
    "organiser": "AlaafinofEko",
    "priceTiers": [
@@ -9232,7 +9256,7 @@
    "flyerImageUrl": null,
    "genres": [],
    "id": "the-countdown-lituation-nye-2026-12-31",
-   "lastVerified": "2026-11-27",
+   "lastVerified": "2026-11-30",
    "name": "The Countdown: Lituation NYE",
    "organiser": "LITUATION EVENTS",
    "priceTiers": [
@@ -9278,7 +9302,7 @@
     "Afrobeats"
    ],
    "id": "lagos-nye-festival-light-fire-2026-12-31",
-   "lastVerified": "2026-11-29",
+   "lastVerified": "2026-11-30",
    "name": "Lagos New Year Festival of Light & Fire",
    "organiser": "NYE Lagos",
    "priceTiers": [
@@ -9326,7 +9350,7 @@
    "flyerImageUrl": null,
    "genres": [],
    "id": "jokers-night-2027-01-01",
-   "lastVerified": "2026-11-27",
+   "lastVerified": "2026-11-30",
    "name": "JOKER'S NIGHT",
    "organiser": "Unknown organiser",
    "priceTiers": [
@@ -9567,7 +9591,7 @@
     "Afrobeats"
    ],
    "id": "ankara-fiesta-2027-2027-01-09",
-   "lastVerified": "2026-11-29",
+   "lastVerified": "2026-11-30",
    "name": "Ankara Fiesta 2027",
    "organiser": "1st Rok Int Events UK",
    "priceTiers": [
@@ -9625,7 +9649,7 @@
    "flyerImageUrl": null,
    "genres": [],
    "id": "awa-yard-party-pool-edition-2027-2027-01-09",
-   "lastVerified": "2026-11-27",
+   "lastVerified": "2026-11-30",
    "name": "Awa Yard Party: Pool Edition 2027",
    "organiser": "Jay Nation Entertainment",
    "priceTiers": [
@@ -9678,7 +9702,7 @@
    ],
    "id": "velvet-chaos-2027-02-06",
    "instagram": null,
-   "lastVerified": "2026-11-25",
+   "lastVerified": "2026-11-30",
    "name": "Velvet Chaos",
    "organiser": "The Underworld Collective",
    "priceTiers": [
@@ -9717,7 +9741,7 @@
    "flyerImageUrl": null,
    "genres": [],
    "id": "homecoming-festival-2027-2027-03-25",
-   "lastVerified": "2026-11-24",
+   "lastVerified": "2026-11-30",
    "name": "HOMECOMING Festival 2027",
    "organiser": "HOMECOMING",
    "priceTiers": [],
@@ -9732,5 +9756,5 @@
    "venueName": null
   }
  ],
- "generatedAt": "2026-11-30T01:31:50Z"
+ "generatedAt": "2026-12-01T01:52:42Z"
 }
