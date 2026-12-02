@@ -650,7 +650,7 @@
    "doorsTime": null,
    "endDate": null,
    "eventType": "club",
-   "flyerDetailImageUrl": null,
+   "flyerDetailImageUrl": "https://raw.githubusercontent.com/fabat01/ravewatchlagos-data/main/images/posters/a634078de64f6a0378727784d8ff0f2c95d4c6a54ff2e0791afe7b528a3beb41-detail.webp",
    "flyerImageUrl": null,
    "genres": [
     "Afrobeats",
@@ -928,7 +928,7 @@
    "doorsTime": "5 PM",
    "endDate": null,
    "eventType": "club",
-   "flyerDetailImageUrl": null,
+   "flyerDetailImageUrl": "https://raw.githubusercontent.com/fabat01/ravewatchlagos-data/main/images/posters/0b7191279d075475b7e80991c0a79b185d2b81d3eb9618437720adb45325d9e8-detail.webp",
    "flyerImageUrl": null,
    "genres": [],
    "id": "pulse-fiesta-2026-2026-12-05",
@@ -5960,7 +5960,7 @@
    "description": "Private beach party and overnight rave at Ilashe Private Beach. First boat leaves 1 PM, the rave kicks off at 10 PM. Top local and international DJs spinning Afrobeats, Amapiano and Afro House.",
    "doorsTime": "1 PM",
    "eventType": "club",
-   "flyerDetailImageUrl": null,
+   "flyerDetailImageUrl": "https://raw.githubusercontent.com/fabat01/ravewatchlagos-data/main/images/posters/3f46d43e5d3b069c8638160026892a10d568ecfd85abe7d102a1d008d066faf6-detail.webp",
    "flyerImageUrl": null,
    "genres": [
     "Afrobeats",
@@ -6356,7 +6356,8 @@
    "ticketLink": "https://www.tix.africa/discover/detty-splash-pool-party-2026",
    "ticketNote": "Tickets on sale via tix.africa.",
    "ticketStatus": "ticketsOnSale",
-   "venueName": "Ambiance Cafe Rooftop"
+   "venueName": "Ambiance Cafe Rooftop",
+   "flyerDetailImageUrl": "https://raw.githubusercontent.com/fabat01/ravewatchlagos-data/main/images/posters/1d9cbd1194fdf6b1ed94fb3b325c587ac7aa406febfefb4dcff00ecdeb7f2d9f-detail.webp"
   },
   {
    "address": "J. Randle Centre for Yoruba Culture and History, Onikan, Lagos Island",
@@ -6663,7 +6664,7 @@
    ],
    "doorsTime": "5 PM",
    "eventType": "club",
-   "flyerDetailImageUrl": null,
+   "flyerDetailImageUrl": "https://raw.githubusercontent.com/fabat01/ravewatchlagos-data/main/images/posters/715add623c5d59e1c7c8f615785732a9d85663e380c9ca2cd25dfe96fb2f20bb-detail.webp",
    "flyerImageUrl": null,
    "genres": [],
    "id": "the-owambe-party-wazobia-extravaganza-2026-12-20",
@@ -6737,7 +6738,8 @@
    "ticketLink": "https://www.astranode.shop/",
    "ticketNote": "Passes on Astranode — Ladies ₦20,000, Gents ₦35,000. Each pass has its own QR code, emailed after payment; up to 4 per order. No white, no entry. The exact address goes to pass holders on the morning of the party.",
    "ticketStatus": "ticketsOnSale",
-   "venueName": "Private house, Lekki Phase 1"
+   "venueName": "Private house, Lekki Phase 1",
+   "flyerDetailImageUrl": "https://raw.githubusercontent.com/fabat01/ravewatchlagos-data/main/images/posters/f19af04e8d1192579a0dc36074efaad7f4e287f5c71acc12935510704243489f-detail.webp"
   },
   {
    "address": "Eleko Beach, Ibeju-Lekki",
@@ -7413,7 +7415,8 @@
    "ticketNote": null,
    "ticketStatus": "ticketsOnSale",
    "unprovenPromoter": false,
-   "venueName": "Lounge 107, Yakoyo"
+   "venueName": "Lounge 107, Yakoyo",
+   "flyerDetailImageUrl": "https://raw.githubusercontent.com/fabat01/ravewatchlagos-data/main/images/posters/4ee45e9cf052fe9f579ef5a8f068fddf3716b405a54af16da65923c7cdd78b55-detail.webp"
   },
   {
    "address": "Glitz Event Center, Lagos",
@@ -10202,5 +10205,5 @@
    "venueName": null
   }
  ],
- "generatedAt": "2026-12-02T01:58:38Z"
+ "generatedAt": "2026-12-02T09:56:59Z"
 }
