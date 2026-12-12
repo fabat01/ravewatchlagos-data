@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T17:44:03Z",
+ "generatedAt": "2026-12-12T00:04:58Z",
  "events": [
   {
    "id": "amapiano-district-groove-district-2026-12-11",
@@ -63,8 +63,8 @@
     }
    ],
    "ticketLink": "https://faaji.app/party/detty2",
-   "ticketNote": "Tickets on sale on Faaji, from ₦16,500 Early Bird (valid till 11 PM). Doors 9 PM at Casa 45.",
-   "ticketStatus": "ticketsOnSale",
+   "ticketNote": "The online ticket page is currently unavailable; confirm entry with the organiser or at Casa 45.",
+   "ticketStatus": "announced",
    "flyerImageUrl": null,
    "flyerDetailImageUrl": "https://raw.githubusercontent.com/fabat01/ravewatchlagos-data/main/images/posters/e40a1d427fcc1da626411f89ca622d7442dd6519898fb287621983585d6f23b7-detail.webp",
    "sourceLinks": [
@@ -80,6 +80,10 @@
     {
      "date": "2026-12-10",
      "description": "Venue announced: Casa 45, Victoria Island. Tickets now on sale from ₦16,500; doors 9 PM. Lineup announced with DJ Benaiah, DJ Shawn, DJ Wanni, DJ Kaywise and more."
+    },
+    {
+     "date": "2026-12-11",
+     "description": "Online ticket page currently unavailable"
     }
    ],
    "description": "Amapiano District returns with Groove District on Friday 11 December. Venue and tickets to be announced.",
@@ -99,7 +103,8 @@
     "DJ Wale",
     "DJ Xclusive"
    ],
-   "followingCount": 0
+   "followingCount": 1,
+   "attendingCount": 1
   },
   {
    "id": "detty-december-run-rave-2026-12-11",
@@ -361,7 +366,8 @@
    "ticketStatus": "soldOut",
    "unprovenPromoter": false,
    "venueName": "Royal Box Event Center",
-   "attendingCount": 1
+   "attendingCount": 2,
+   "followingCount": 0
   },
   {
    "address": "146A Ligali Ayorinde Street, VI",
@@ -550,7 +556,7 @@
     }
    ],
    "ticketLink": null,
-   "ticketNote": "Entry is listed from ₦2,000; no online ticket link was published on the listings checked, so confirm entry at the venue.",
+   "ticketNote": "Entry is ₦2,000; the online ticket page is currently unavailable, so confirm entry at the venue.",
    "ticketStatus": "announced",
    "flyerImageUrl": null,
    "sourceLinks": [
@@ -563,11 +569,19 @@
     {
      "date": "2026-12-11",
      "description": "Added to the feed"
+    },
+    {
+     "date": "2026-12-11",
+     "description": "DJ Abby announced"
     }
    ],
    "unprovenPromoter": false,
    "description": "A late-night dance party at Mirrage Sport Lounge in Ikate, with DJ sets spanning Afrobeats and electronic music, light shows and dancing into the late hours. Doors 8 PM.",
-   "eventType": "rave"
+   "eventType": "rave",
+   "djs": [
+    "DJ Abby"
+   ],
+   "flyerDetailImageUrl": "https://raw.githubusercontent.com/fabat01/ravewatchlagos-data/main/images/posters/38577be48a608b0f0c14899d43288828ff816df58e1ff0bae8f56c309b1ab6e0-detail.webp"
   },
   {
    "address": "Greatville, Surulere, Lagos",
@@ -618,7 +632,8 @@
    "ticketStatus": "ticketsOnSale",
    "unprovenPromoter": false,
    "venueName": "Greatville",
-   "flyerDetailImageUrl": "https://raw.githubusercontent.com/fabat01/ravewatchlagos-data/main/images/posters/c362c6e1a89e53b43b6ac1e175d457ab91ceb30cc5208b1e794e9adcc1983300-detail.webp"
+   "flyerDetailImageUrl": "https://raw.githubusercontent.com/fabat01/ravewatchlagos-data/main/images/posters/c362c6e1a89e53b43b6ac1e175d457ab91ceb30cc5208b1e794e9adcc1983300-detail.webp",
+   "followingCount": 0
   },
   {
    "area": "Ikeja",
@@ -1156,7 +1171,8 @@
    "ticketNote": "Doors 9 PM till late. Earlybird ₦4,500 sold out.",
    "ticketStatus": "ticketsOnSale",
    "unprovenPromoter": true,
-   "venueName": "Cairo by LYA"
+   "venueName": "Cairo by LYA",
+   "attendingCount": 0
   },
   {
    "address": null,
@@ -1358,6 +1374,65 @@
    "ticketStatus": "ticketsOnSale",
    "unprovenPromoter": false,
    "venueName": "Timeless Havens"
+  },
+  {
+   "id": "arter-dark-lagos-rebel-night-2026-12-12",
+   "name": "ARTER DARK LAGOS — REBEL NIGHT",
+   "organiser": "ADL",
+   "series": null,
+   "date": "2026-12-12",
+   "doorsTime": "10 PM",
+   "venueName": "Citi Lounge",
+   "area": "Surulere",
+   "address": "9 Mabo Street, Surulere, Lagos",
+   "genres": [],
+   "ageLimit": "18+",
+   "priceTiers": [
+    {
+     "name": "Early Bird",
+     "priceNaira": 5000,
+     "note": null
+    },
+    {
+     "name": "Gate",
+     "priceNaira": 7000,
+     "note": null
+    },
+    {
+     "name": "VIP",
+     "priceNaira": 50000,
+     "note": null
+    },
+    {
+     "name": "Table of 5",
+     "priceNaira": 200000,
+     "note": null
+    }
+   ],
+   "ticketLink": "https://app.globiqo.app/e/arter-dark-lagos-rebel-night",
+   "ticketNote": "Tickets on sale on Globiqo.",
+   "ticketStatus": "ticketsOnSale",
+   "flyerImageUrl": null,
+   "djs": [
+    "General DJ Plenty",
+    "DJ Wills",
+    "DJ Nery"
+   ],
+   "sourceLinks": [
+    "https://app.globiqo.app/e/arter-dark-lagos-rebel-night",
+    "https://www.globiqo.app/discover"
+   ],
+   "lastVerified": "2026-12-11",
+   "changeLog": [
+    {
+     "date": "2026-12-11",
+     "description": "Added — tickets on sale."
+    }
+   ],
+   "unprovenPromoter": true,
+   "description": "A late-night party at Citi Lounge in Surulere with General DJ Plenty, DJ Wills and DJ Nery, running 10 PM–4 AM. 18+.",
+   "eventType": "club",
+   "flyerDetailImageUrl": "https://raw.githubusercontent.com/fabat01/ravewatchlagos-data/main/images/posters/c74cb6d12876632ad520432fa52b5d526cb60beece216dc202d164949c044096-detail.webp"
   },
   {
    "address": "Baale Street, Moba, Ajah",
@@ -2484,6 +2559,10 @@
     {
      "date": "2026-11-20",
      "description": "18+ age limit confirmed; presented by OAE Consults."
+    },
+    {
+     "date": "2026-12-11",
+     "description": "Online ticket page currently unavailable"
     }
    ],
    "date": "2026-12-12",
@@ -2510,8 +2589,8 @@
     "https://tix.africa/discover/whitetide"
    ],
    "ticketLink": "https://tix.africa/discover/whitetide",
-   "ticketNote": "Tickets via tix.africa. All-white dress; runs noon till dawn.",
-   "ticketStatus": "ticketsOnSale",
+   "ticketNote": "The online ticket page is currently unavailable; entry was listed at ₦30,000 for Timeless Beach, Okun-Ajah.",
+   "ticketStatus": "announced",
    "unprovenPromoter": true,
    "venueName": "Timeless Beach"
   },
@@ -2791,7 +2870,8 @@
    "ticketNote": "Tickets on sale on tix.africa (prices incl. fees as shown).",
    "ticketStatus": "ticketsOnSale",
    "unprovenPromoter": false,
-   "venueName": "Balmoral Convention Center"
+   "venueName": "Balmoral Convention Center",
+   "followingCount": 0
   },
   {
    "address": "76 Marwa Rd, Satellite Town, Lagos",
@@ -3790,6 +3870,75 @@
    "ticketStatus": "ticketsOnSale",
    "unprovenPromoter": false,
    "venueName": "The Clubhouse Lagos"
+  },
+  {
+   "id": "apapa-wet-party-2026-12-17",
+   "name": "Apapa Wet Party",
+   "organiser": "Olizzy Entertainment",
+   "series": null,
+   "date": "2026-12-17",
+   "doorsTime": "10 PM",
+   "venueName": "Club Luxe Apapa",
+   "area": "Apapa",
+   "address": "13 Parklane, Apapa Shoprite Rooftop, Lagos",
+   "genres": [],
+   "ageLimit": "18+",
+   "priceTiers": [
+    {
+     "name": "Regular Female",
+     "priceNaira": 10000,
+     "note": "Pass for female only"
+    },
+    {
+     "name": "Regular",
+     "priceNaira": 20000,
+     "note": null
+    },
+    {
+     "name": "VIP Table",
+     "priceNaira": 100000,
+     "note": "5 people per table"
+    },
+    {
+     "name": "Premium Table",
+     "priceNaira": 200000,
+     "note": "5 people per table"
+    },
+    {
+     "name": "Gold Table",
+     "priceNaira": 500000,
+     "note": "5 people per table"
+    },
+    {
+     "name": "Kings Table",
+     "priceNaira": 1000000,
+     "note": "5 people per table"
+    }
+   ],
+   "ticketLink": "https://app.globiqo.app/e/apapa-wet-party",
+   "ticketNote": "Tickets on sale on Globiqo.",
+   "ticketStatus": "ticketsOnSale",
+   "flyerImageUrl": null,
+   "djs": [
+    "DJ Splif",
+    "DJ Chimax",
+    "DJ DOTMAN"
+   ],
+   "sourceLinks": [
+    "https://app.globiqo.app/e/apapa-wet-party",
+    "https://www.globiqo.app/discover"
+   ],
+   "lastVerified": "2026-12-11",
+   "changeLog": [
+    {
+     "date": "2026-12-11",
+     "description": "Added — tickets on sale."
+    }
+   ],
+   "unprovenPromoter": true,
+   "description": "Olizzy Entertainment presents the Apapa Wet Party at Club Luxe Apapa, on the Shoprite rooftop in Apapa, 10 PM–5 AM, with DJ Splif, DJ Chimax and DJ DOTMAN. 18+.",
+   "eventType": "club",
+   "flyerDetailImageUrl": "https://raw.githubusercontent.com/fabat01/ravewatchlagos-data/main/images/posters/1b8eb0d5c54ed600ed4c6b431980422494732acad4aa053a86111bc1ad94327f-detail.webp"
   },
   {
    "id": "cultur-fm-friends-2026-12-17",
@@ -5459,6 +5608,61 @@
    "ticketStatus": "ticketsOnSale",
    "unprovenPromoter": false,
    "venueName": "Bature Brewery"
+  },
+  {
+   "id": "golden-hour-lagos-sunset-afro-house-party-2026-12-19",
+   "name": "Golden Hour Lagos: Sunset Afro-House Party",
+   "organiser": "Tunde Emeka Hassan",
+   "series": null,
+   "date": "2026-12-19",
+   "doorsTime": "4 PM",
+   "venueName": "The Deck at Eko Waterfront",
+   "area": "Victoria Island",
+   "address": "Ahmadu Bello Way, Victoria Island, Lagos",
+   "genres": [
+    "Afro House",
+    "Amapiano"
+   ],
+   "ageLimit": null,
+   "priceTiers": [
+    {
+     "name": "Early Bird",
+     "priceNaira": 10000,
+     "note": null
+    },
+    {
+     "name": "Regular",
+     "priceNaira": 15000,
+     "note": null
+    },
+    {
+     "name": "VIP Deck",
+     "priceNaira": 50000,
+     "note": null
+    }
+   ],
+   "ticketLink": "https://app.globiqo.app/e/golden-hour-lagos-sunset-afro-house-party",
+   "ticketNote": "Tickets on sale on Globiqo.",
+   "ticketStatus": "ticketsOnSale",
+   "flyerImageUrl": null,
+   "djs": [
+    "DJ Kaira Sol"
+   ],
+   "sourceLinks": [
+    "https://app.globiqo.app/e/golden-hour-lagos-sunset-afro-house-party",
+    "https://www.globiqo.app/discover"
+   ],
+   "lastVerified": "2026-12-11",
+   "changeLog": [
+    {
+     "date": "2026-12-11",
+     "description": "Added — tickets on sale."
+    }
+   ],
+   "unprovenPromoter": true,
+   "description": "A sunset party over the lagoon at The Deck at Eko Waterfront, Victoria Island, with Afro-house and amapiano DJs headlined by DJ Kaira Sol. Doors 4 PM, music till 11 PM. Dress code: all white with a touch of gold.",
+   "eventType": "rave",
+   "flyerDetailImageUrl": "https://raw.githubusercontent.com/fabat01/ravewatchlagos-data/main/images/posters/a0d2176190f51ca273bbe255f19cf303e2229e9b245a071c740706b9c8012ecc-detail.webp"
   },
   {
    "address": "Opposite Jay Hotel, Eputu, Ibeju-Lekki",
@@ -8086,16 +8290,26 @@
    "ageLimit": null,
    "priceTiers": [
     {
-     "name": "Entry",
-     "priceNaira": 5000,
-     "note": "Tickets from ₦5,000; table reservations by phone"
+     "name": "Regular",
+     "priceNaira": 5500,
+     "note": "Includes ₦500 fee; admits one"
+    },
+    {
+     "name": "VIP",
+     "priceNaira": 50000,
+     "note": "VIP section, games, VIP bar and lounge"
+    },
+    {
+     "name": "Table of 10",
+     "priceNaira": 10801000,
+     "note": "Table lounge for 10, including ₦801,000 fee"
     }
    ],
    "ticketLink": "https://tix.africa/discover/my-music-my-city",
-   "ticketNote": "Tickets are on sale online from ₦5,000. Table reservations: 09045633830.",
+   "ticketNote": "Tickets on sale on tix.africa, from ₦5,500. Table reservations: 09045633830.",
    "ticketStatus": "ticketsOnSale",
    "flyerImageUrl": null,
-   "flyerDetailImageUrl": null,
+   "flyerDetailImageUrl": "https://raw.githubusercontent.com/fabat01/ravewatchlagos-data/main/images/posters/e22233560dc6f406d48334a0a7568399f91f8fe06dc17fcde4db4745302774cc-detail.webp",
    "djs": [
     "DJbig N",
     "DJ Neptune",
@@ -8122,6 +8336,10 @@
     {
      "date": "2026-12-11",
      "description": "Added — Christmas Eve DJ party at The Stable, Surulere, doors 3 PM, tickets on sale from ₦5,000."
+    },
+    {
+     "date": "2026-12-11",
+     "description": "Ticket prices updated — Regular ₦5,500, VIP ₦50,000"
     }
    ],
    "unprovenPromoter": false,
