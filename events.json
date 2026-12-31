@@ -78,898 +78,6 @@
       "venueName": "Detty December Village"
     },
     {
-      "address": "Royal View Estate, Ikate, Lekki",
-      "ageLimit": "18+",
-      "area": "Lekki",
-      "changeLog": [
-        {
-          "date": "2026-11-20",
-          "description": "Listed — Lagos December Culture Festival, Dec 26–29, Royal View Estate, Sinatra and Voda Beach Club. DJ Obi, DJ Consequence, DJ Kaywise and Uncle Waffles. Day Pass ₦5,000."
-        },
-        {
-          "date": "2026-12-02",
-          "description": "Cancelled — ticket sales are unavailable."
-        },
-        {
-          "date": "2026-12-07",
-          "description": "Doors time corrected to 8:30 PM."
-        }
-      ],
-      "date": "2026-12-26",
-      "dayVenues": [
-        {
-          "date": "2026-12-26",
-          "venue": "Royal View Estate"
-        },
-        {
-          "date": "2026-12-27",
-          "venue": "Sinatra"
-        },
-        {
-          "date": "2026-12-28",
-          "venue": "Voda Beach Club"
-        }
-      ],
-      "description": "Three days of themed December parties across Royal View Estate, Sinatra and Voda Beach Club — DJ Obi, DJ Consequence, DJ Kaywise and Uncle Waffles on the decks, with Ayra Starr as special guest on the opening night. Doors 8:30 PM, 9 PM–4 AM.",
-      "djs": [
-        "DJ Obi",
-        "DJ Consequence",
-        "DJ Kaywise",
-        "Uncle Waffles"
-      ],
-      "doorsTime": "8:30 PM",
-      "endDate": "2026-12-29",
-      "eventType": "club",
-      "flyerDetailImageUrl": "https://raw.githubusercontent.com/fabat01/ravewatchlagos-data/main/images/posters/463571c9f6811f76bd9d4b7b18b24f52ad3fcef9aed41839ca69fc11e3251348-detail.webp",
-      "flyerImageUrl": null,
-      "genres": [
-        "Afrobeats",
-        "Amapiano",
-        "Dancehall",
-        "UK Funky"
-      ],
-      "id": "lagos-december-culture-festival-2026-12-26",
-      "instagram": null,
-      "lastVerified": "2026-12-28",
-      "name": "Lagos December Culture Festival",
-      "organiser": "Tiqstar Events",
-      "priceTiers": [
-        {
-          "name": "Day Pass",
-          "note": null,
-          "priceNaira": 5000
-        },
-        {
-          "name": "3-Day Bundle",
-          "note": null,
-          "priceNaira": 12000
-        },
-        {
-          "name": "VIP Cabana Package",
-          "note": null,
-          "priceNaira": 120000
-        }
-      ],
-      "series": null,
-      "sourceLinks": [
-        "https://tiqstar.com/events/lagos-december-culture-festival"
-      ],
-      "ticketLink": "https://tiqstar.com/events/lagos-december-culture-festival",
-      "ticketNote": "This event has been cancelled — ticket sales are unavailable on Tiqstar.",
-      "ticketStatus": "cancelled",
-      "unprovenPromoter": false,
-      "venueName": "Royal View Estate"
-    },
-    {
-      "address": "Ikate Elegushi Beach, Lekki",
-      "area": "Lekki",
-      "changeLog": [
-        {
-          "date": "2026-12-06",
-          "description": "Listed — Afro and Mara by the Beach, Tuesday 29 December at 234 Lofts Beach Resort, Lekki. Tickets from ₦10,000."
-        },
-        {
-          "date": "2026-12-11",
-          "description": "Music updated — Afro and Mara by the Beach is now listed as a Rave."
-        }
-      ],
-      "date": "2026-12-29",
-      "description": "Afrobeats and Amapiano beach party at Elegushi with five DJs, by Gbadun Lagos Ent. — DJ Lyta, Hypelord Blayz, DJ Brain, DJ Saundboy and DJ Steppy, 5 PM.",
-      "djs": [
-        "DJ Lyta",
-        "Hypelord Blayz",
-        "DJ Brain",
-        "DJ Saundboy",
-        "DJ Steppy"
-      ],
-      "doorsTime": "5 PM",
-      "eventType": "rave",
-      "flyerDetailImageUrl": "https://raw.githubusercontent.com/fabat01/ravewatchlagos-data/main/images/posters/b557534069f59de6975d585b060905d948969727b040643e64efa0a522edebff-detail.webp",
-      "flyerImageUrl": null,
-      "genres": [
-        "Afrobeats",
-        "Amapiano",
-        "Mara"
-      ],
-      "id": "afro-and-mara-by-the-beach-2026-12-29",
-      "lastVerified": "2026-12-29",
-      "name": "Afro and Mara by the Beach",
-      "organiser": "Gbadun Lagos Ent",
-      "priceTiers": [
-        {
-          "name": "General Admission",
-          "note": "Online",
-          "priceNaira": 10000
-        },
-        {
-          "name": "At the Gate",
-          "priceNaira": 15000
-        },
-        {
-          "name": "Silva",
-          "priceNaira": 300000
-        },
-        {
-          "name": "Diamond",
-          "priceNaira": 500000
-        },
-        {
-          "name": "Royal Highness",
-          "priceNaira": 1000000
-        }
-      ],
-      "series": null,
-      "sourceLinks": [
-        "https://www.jaiyetracker.com/event/afro-and-mara-by-the-beach-1229",
-        "https://popouttickets.com/events/GbadunLagos"
-      ],
-      "ticketLink": "https://popouttickets.com/events/GbadunLagos",
-      "ticketNote": "Tickets from ₦10,000 on Popout — ₦15,000 at the gate; Silva ₦300,000, Diamond ₦500,000, Royal Highness ₦1,000,000.",
-      "ticketStatus": "ticketsOnSale",
-      "unprovenPromoter": false,
-      "venueName": "234 Lofts Beach Resort"
-    },
-    {
-      "address": null,
-      "ageLimit": null,
-      "area": "Oniru",
-      "changeLog": [
-        {
-          "date": "2026-12-12",
-          "description": "Listed — B3AM Galaxy returns for its third edition at The Clubhouse Lagos, 10 PM, electronic music till morning. Tickets ₦8,000."
-        },
-        {
-          "date": "2026-12-28",
-          "description": "Venue confirmed as Landmark Towers, Landmark Beach, Oniru. Final Release tickets are ₦16,300 including fees; couple tickets ₦30,440 including fees. Earlier tiers are sold out."
-        }
-      ],
-      "date": "2026-12-29",
-      "description": "B3AM Galaxy 003 at The Clubhouse Lagos, Landmark Towers, Victoria Island — an electronic rave, Tuesday 29 December, 10 PM.",
-      "doorsTime": "10 PM",
-      "eventType": "rave",
-      "flyerDetailImageUrl": "https://raw.githubusercontent.com/fabat01/ravewatchlagos-data/main/images/posters/56a9e0a9999e7b7676cc9e668685f38f1b863084f9b05ce5d1ad485a041723d7-detail.webp",
-      "flyerImageUrl": null,
-      "genres": [
-        "Electronic"
-      ],
-      "id": "b3am-galaxy-003-2026-12-29",
-      "lastVerified": "2026-12-29",
-      "name": "B3AM Galaxy 003",
-      "organiser": "BluePeak Talent & Event",
-      "priceTiers": [
-        {
-          "name": "General Admission Final Release",
-          "priceNaira": 15000,
-          "note": "Checkout total ₦16,300 incl. ₦1,300 fee"
-        },
-        {
-          "name": "Couple Ticket Final Release",
-          "priceNaira": 28000,
-          "note": "Checkout total ₦30,440 incl. ₦2,440 fee"
-        }
-      ],
-      "series": "B3AM Galaxy",
-      "sourceLinks": [
-        "https://wetinuneed.com/event/parties/victoria-island/b3am-galaxy",
-        "https://wetinuneed.com/event/event-list",
-        "https://tix.africa/discover/b3amgalaxy3"
-      ],
-      "ticketLink": "https://tix.africa/discover/b3amgalaxy3",
-      "ticketNote": "Tickets ₦8,000 on tix.africa.",
-      "ticketStatus": "ticketsOnSale",
-      "unprovenPromoter": false,
-      "venueName": "Landmark Towers, Landmark Beach"
-    },
-    {
-      "series": null,
-      "endDate": null,
-      "address": "23 Road, W Close, Festac Town, Lagos",
-      "ageLimit": null,
-      "flyerImageUrl": null,
-      "unprovenPromoter": false,
-      "lastVerified": "2026-12-29",
-      "changeLog": [
-        {
-          "date": "2026-12-28",
-          "description": "Added to the list."
-        }
-      ],
-      "id": "back-yard-party-the-home-coming-2026-12-29",
-      "name": "Back Yard Party: The Home Coming",
-      "organiser": "Unknown organiser",
-      "date": "2026-12-29",
-      "doorsTime": "4 PM",
-      "venueName": "Sprite Court",
-      "area": "Festac Town",
-      "genres": [],
-      "eventType": "club",
-      "priceTiers": [
-        {
-          "name": "Early Bird",
-          "priceNaira": 10000
-        },
-        {
-          "name": "Regular",
-          "priceNaira": 15000
-        },
-        {
-          "name": "VIP",
-          "priceNaira": 25000
-        },
-        {
-          "name": "VVIP + Table for 5",
-          "priceNaira": 300000
-        },
-        {
-          "name": "VVIP + Backstage + Table for 8",
-          "priceNaira": 500000
-        }
-      ],
-      "ticketLink": "https://popouttickets.com/events/20s",
-      "ticketStatus": "ticketsOnSale",
-      "ticketNote": "Tickets through Popout from ₦10,000. 4 PM–2 AM.",
-      "description": "Back Yard Party: The Home Coming at Sprite Court, Festac Town, 4 PM–2 AM. Host DJs DJ Muski and DJ Piper, with Dave the Oracle as special guest.",
-      "sourceLinks": [
-        "https://popouttickets.com/events/20s",
-        "https://www.jaiyetracker.com/event/back-yard-party-the-home-coming-1229"
-      ],
-      "djs": [
-        "DJ Muski",
-        "DJ Piper"
-      ],
-      "flyerDetailImageUrl": "https://raw.githubusercontent.com/fabat01/ravewatchlagos-data/main/images/posters/64fcbc77a2bb24486ba141ea1ad231c3386804e283b1cbfc02e31dac2520570d-detail.webp"
-    },
-    {
-      "address": "28 Awolowo Road, Ikoyi, Lagos",
-      "ageLimit": "21+",
-      "area": "Ikoyi",
-      "changeLog": [
-        {
-          "date": "2026-11-07",
-          "description": "Listed — Club 53's first event — venue and lineup still to be announced. Tickets on sale soon. 21+."
-        },
-        {
-          "date": "2026-12-01",
-          "description": "Tickets now on sale"
-        },
-        {
-          "date": "2026-12-01",
-          "description": "Doors time corrected to 10 PM."
-        },
-        {
-          "date": "2026-12-03",
-          "description": "Early Bird tickets sold out."
-        },
-        {
-          "date": "2026-12-09",
-          "description": "Age limit confirmed: 21+."
-        },
-        {
-          "date": "2026-12-24",
-          "description": "Early Bird and General Admission have sold out; tables listed separately."
-        },
-        {
-          "date": "2026-12-25",
-          "description": "General Admission is back on sale at ₦50,000; Early Bird sold out."
-        },
-        {
-          "date": "2026-12-26",
-          "description": "Venue announced: Lagos Motor Boat Club, Ikoyi. Lineup announced with Zlatan as special guest. General Admission sold out — tables by reservation."
-        },
-        {
-          "date": "2026-12-27",
-          "description": "Sold out — all ticket tiers, including Last Call, have sold out."
-        },
-        {
-          "date": "2026-12-28",
-          "description": "A new Check Up! ticket tier at ₦70,000 is now available; earlier tiers remain sold out. Zlatan appears as a special guest."
-        },
-        {
-          "date": "2026-12-29",
-          "description": "Check Up! and Wild Card tiers sold out — Last Last tickets now ₦100,000."
-        }
-      ],
-      "date": "2026-12-29",
-      "description": "Club 53's first event at Lagos Motor Boat Club, Ikoyi, with Zlatan as special guest alongside Uncle Bubu, Yosa, Azeez, Bowo, Atobz, Shakara, Jodie, Jay Drums and Danny Brown. 21+.",
-      "doorsTime": "10 PM",
-      "eventType": "club",
-      "flyerDetailImageUrl": "https://raw.githubusercontent.com/fabat01/ravewatchlagos-data/main/images/posters/5d482ecc33a8038bb06866fa5aa79c5c8ff354529e6c59b2bded34adb80f4c86-detail.webp",
-      "flyerImageUrl": null,
-      "genres": [],
-      "id": "club-53-first-event-2026-12-29",
-      "lastVerified": "2026-12-29",
-      "name": "Club 53: First Event",
-      "organiser": "Club 53",
-      "priceTiers": [
-        {
-          "name": "Early Bird",
-          "priceNaira": 30000,
-          "note": "sold out"
-        },
-        {
-          "name": "General Admission",
-          "priceNaira": 50000,
-          "note": "sold out"
-        },
-        {
-          "name": "Last Call",
-          "priceNaira": 60000,
-          "note": "sold out"
-        },
-        {
-          "name": "Check Up!",
-          "priceNaira": 70000,
-          "note": "sold out"
-        },
-        {
-          "name": "Wild Card",
-          "priceNaira": 80000,
-          "note": "sold out"
-        },
-        {
-          "name": "Last Last",
-          "priceNaira": 100000,
-          "note": "available now"
-        }
-      ],
-      "series": "Club 53",
-      "sourceLinks": [
-        "https://club53.ng/",
-        "https://www.instagram.com/club53.ng/",
-        "https://exa.theexhibit.co/events/C5-2026-sjaqsjkcm"
-      ],
-      "ticketLink": "https://exa.theexhibit.co/events/C5-2026-sjaqsjkcm",
-      "ticketNote": "Last Last tickets ₦100,000 on sale now — every earlier tier has sold out. 21+.",
-      "ticketStatus": "ticketsOnSale",
-      "unprovenPromoter": true,
-      "venueName": "Lagos Motor Boat Club",
-      "djs": [
-        "Uncle Bubu",
-        "Yosa",
-        "Azeez",
-        "Bowo",
-        "Atobz",
-        "Shakara",
-        "Jodie",
-        "Jay Drums",
-        "Danny Brown"
-      ]
-    },
-    {
-      "address": null,
-      "ageLimit": null,
-      "area": "Victoria Island",
-      "attendingCount": 0,
-      "changeLog": [
-        {
-          "date": "2026-10-22T00:00:00.000",
-          "description": "Listed — Disturbing Gidi's year-end night at Casa 45; ticketsSoon on the organiser's own site; prices/doors TBA."
-        },
-        {
-          "date": "2026-11-22",
-          "description": "Area corrected — Victoria Island."
-        },
-        {
-          "date": "2026-11-25",
-          "description": "Music styles updated to include Afro Tech"
-        }
-      ],
-      "date": "2026-12-29",
-      "description": "Disturbing Gidi's last party of the year at Casa 45 — Afrobeat, Afro tech, Amapiano and house from the Ember SZN run. Tickets not yet released.",
-      "doorsTime": null,
-      "eventType": "club",
-      "flyerDetailImageUrl": "https://raw.githubusercontent.com/fabat01/ravewatchlagos-data/main/images/posters/6de439b2ea6cd28c79301efceb49862fa992dd7d6258dd10ffad53d0286d7afb-detail.webp",
-      "flyerImageUrl": null,
-      "genres": [
-        "Afrobeats",
-        "Amapiano",
-        "House",
-        "Afro Tech"
-      ],
-      "id": "gidi-end-of-year-party-2026-12-29",
-      "instagram": {
-        "organiser": "@wearedisturbinggidi"
-      },
-      "lastVerified": "2026-12-29",
-      "name": "Gidi End of the Year Party",
-      "organiser": "Disturbing Gidi",
-      "priceTiers": [
-        {
-          "name": "Entry",
-          "note": null,
-          "priceNaira": null
-        }
-      ],
-      "series": "Gidi SZN",
-      "sourceLinks": [
-        "https://disturbinggidi.com/"
-      ],
-      "ticketLink": null,
-      "ticketNote": "Organiser's own site: TICKETS SOON — part of the Ember SZN four-night run; the Halloween edition sold via Tramango.",
-      "ticketStatus": "ticketsSoon",
-      "unprovenPromoter": false,
-      "venueName": "Casa 45"
-    },
-    {
-      "address": "Sol Beach, Elegushi Private Beach Gate 2, Oniru, Lagos",
-      "ageLimit": null,
-      "area": "Oniru",
-      "changeLog": [
-        {
-          "date": "2026-12-13",
-          "description": "Added to the list — Love in the Boulevard marks two years at Sol Beach."
-        },
-        {
-          "date": "2026-12-28",
-          "description": "Full DJ lineup announced: Kwame Again, Pam Pam, Kwevo, AF DJ, Latitude and Champ. Tickets range up to ₦68,500."
-        },
-        {
-          "date": "2026-12-29",
-          "description": "Lowest ticket is now ₦12,500."
-        }
-      ],
-      "date": "2026-12-29",
-      "description": "Love in the Boulevard marks two years with an R&B party at Sol Beach, Elegushi Private Beach Gate 2, running 4 PM to 4 AM. The lineup includes Kwame Again, Pam Pam, Kwevo, AF DJ, Latitude and Champ, with Pop R&B, Afro R&B, Hip Hop R&B and Alternative R&B. Dress code is Afrocentric.",
-      "djs": [
-        "Kwame Again",
-        "Pam Pam",
-        "Kwevo",
-        "AF DJ",
-        "Latitude",
-        "Champ"
-      ],
-      "doorsTime": "4 PM",
-      "eventType": "club",
-      "flyerDetailImageUrl": "https://raw.githubusercontent.com/fabat01/ravewatchlagos-data/main/images/posters/9d4b72bb90a49d304f660cb749eaf8efbc8264e8be678869e509e2f4312f7168-detail.webp",
-      "flyerImageUrl": null,
-      "genres": [
-        "R&B",
-        "Hip Hop"
-      ],
-      "id": "love-in-the-boulevard-2nd-anniversary-2026-12-29",
-      "lastVerified": "2026-12-29",
-      "name": "Love in the Boulevard – 2nd Anniversary",
-      "organiser": "Love in the Boulevard",
-      "priceTiers": [
-        {
-          "name": "Tickets",
-          "priceNaira": 12500,
-          "note": "prices range ₦12,500–₦68,500 depending on ticket type"
-        }
-      ],
-      "series": null,
-      "sourceLinks": [
-        "https://www.loveintheboulevard.com/locations/LITB-Lagos",
-        "https://tikkets.io/event/love-in-the-boulevard-2nd-anniversary"
-      ],
-      "ticketLink": "https://tikkets.io/event/love-in-the-boulevard-2nd-anniversary",
-      "ticketNote": "Tickets on sale via Tikkets, from ₦12,500 up to ₦68,500.",
-      "ticketStatus": "ticketsOnSale",
-      "unprovenPromoter": false,
-      "venueName": "Sol Beach, Elegushi Private Beach Gate 2"
-    },
-    {
-      "address": "J. Randle Centre for Yoruba Culture & History, Onikan, Lagos Island, Lagos",
-      "ageLimit": "18+",
-      "area": "Onikan",
-      "changeLog": [
-        {
-          "date": "2026-12-11",
-          "description": "Added — WACPEOPLE's 10-year celebration at J. Randle Centre, Onikan, with a late-night DJ rave room; Early bird ₦5,000."
-        },
-        {
-          "date": "2026-12-16",
-          "description": "The ₦5,000 early bird ended on 14 December — Standard tickets are now ₦15,000."
-        },
-        {
-          "date": "2026-12-26",
-          "description": "Prices reduced: Standard ₦10,000, Couple ₦19,000, Squad of 5 ₦45,000. DJ lineup announced."
-        }
-      ],
-      "date": "2026-12-29",
-      "description": "WACPEOPLE marks ten years with The Gyration at J. Randle Centre, Onikan — six rooms from midday to 5 AM, building into That New Rave, a late-night DJ dancefloor, alongside a costume festival, exhibition and games. 18+.",
-      "doorsTime": "12 PM",
-      "eventType": "club",
-      "flyerDetailImageUrl": "https://raw.githubusercontent.com/fabat01/ravewatchlagos-data/main/images/posters/ce592e4267c2ddbfba9af420103b0e07f761b3ad28b8e16da2784ef25e79f398-detail.webp",
-      "flyerImageUrl": null,
-      "genres": [],
-      "id": "mewa-the-gyration-2026-12-29",
-      "lastVerified": "2026-12-29",
-      "name": "MEWA: The Gyration",
-      "organiser": "WACPEOPLE",
-      "priceTiers": [
-        {
-          "name": "Standard",
-          "priceNaira": 10000
-        },
-        {
-          "name": "Couple",
-          "priceNaira": 19000,
-          "note": "admits 2"
-        },
-        {
-          "name": "Squad of 5",
-          "priceNaira": 45000,
-          "note": "admits 5"
-        }
-      ],
-      "series": "MEWA",
-      "sourceLinks": [
-        "https://wacpeople.com/mewa"
-      ],
-      "ticketLink": "https://wacpeople.com/mewa",
-      "ticketNote": "Tickets on sale on the organiser's site — Standard ₦10,000, Couple ₦19,000 for two, Squad of 5 ₦45,000 for five. One ticket covers all six rooms, 12 PM–5 AM.",
-      "ticketStatus": "ticketsOnSale",
-      "unprovenPromoter": false,
-      "venueName": "J. Randle Centre",
-      "djs": [
-        "Oko Madam",
-        "Finding Alli",
-        "IMJ",
-        "Nastymane",
-        "Damie",
-        "Osagie"
-      ]
-    },
-    {
-      "series": null,
-      "endDate": null,
-      "address": "364 Ikorodu Road, Mende, Maryland, Lagos",
-      "ageLimit": null,
-      "flyerImageUrl": null,
-      "unprovenPromoter": true,
-      "lastVerified": "2026-12-29",
-      "changeLog": [
-        {
-          "date": "2026-12-28",
-          "description": "Added to the list."
-        }
-      ],
-      "id": "offline-001-2026-12-29",
-      "name": "OFFLINE 001 (End of Year Rave)",
-      "organiser": "Bigfoot Entertainment",
-      "date": "2026-12-29",
-      "doorsTime": "8 PM",
-      "venueName": "D'Lord Event Space",
-      "area": "Maryland",
-      "genres": [
-        "Afrobeats",
-        "Amapiano",
-        "Afro House"
-      ],
-      "eventType": "rave",
-      "priceTiers": [
-        {
-          "name": "Early Bird",
-          "priceNaira": 5000,
-          "note": "Checkout total ₦5,500 incl. ₦500 fee"
-        },
-        {
-          "name": "At the Gate",
-          "priceNaira": 7000,
-          "note": "door price"
-        },
-        {
-          "name": "VIP",
-          "priceNaira": 20000
-        },
-        {
-          "name": "Offline Crew Pass (5 people)",
-          "priceNaira": 22500,
-          "note": "Checkout total ₦24,800 incl. fee"
-        },
-        {
-          "name": "Offline Squad Pass (10 people)",
-          "priceNaira": 40000,
-          "note": "Checkout total ₦44,200 incl. fee"
-        },
-        {
-          "name": "Offline VIP Crew Pass (5 people)",
-          "priceNaira": 90000,
-          "note": "Checkout total ₦97,700 incl. fee"
-        },
-        {
-          "name": "Offline VIP Squad Pass (10 people)",
-          "priceNaira": 160000,
-          "note": "Checkout total ₦173,800 incl. fee"
-        }
-      ],
-      "ticketLink": "https://tix.africa/discover/offline-001-end-of-year-rave-29-12-26",
-      "ticketStatus": "ticketsOnSale",
-      "ticketNote": "Tickets on Tix Africa from ₦5,500 including fees; ₦7,000 at the gate. 8 PM–5 AM, open-air.",
-      "description": "OFFLINE 001 is an open-air end-of-year rave at D'Lord Event Space in Maryland, running 8 PM–5 AM with Afrobeats, Amapiano and Afro House.",
-      "sourceLinks": [
-        "https://tix.africa/discover/offline-001-end-of-year-rave-29-12-26",
-        "https://highlywelcome.com/event/offline-001-end-of-year-rave",
-        "https://www.jaiyetracker.com/event/offline-001-end-of-year-rave-1229"
-      ],
-      "instagram": {
-        "organiser": "@offlinerepublic"
-      },
-      "flyerDetailImageUrl": "https://raw.githubusercontent.com/fabat01/ravewatchlagos-data/main/images/posters/2ace59b551b625422f42ec40460a1893717f884c405640fc0389396429b53269-detail.webp"
-    },
-    {
-      "id": "restless-december-2026-12-29",
-      "name": "Restless December",
-      "organiser": "The Restless Society",
-      "date": "2026-12-29",
-      "doorsTime": "10 PM",
-      "venueName": "The Bell Events Centre",
-      "area": "Lagos Island",
-      "genres": [],
-      "eventType": "club",
-      "priceTiers": [
-        {
-          "name": "General",
-          "priceNaira": 10000,
-          "note": "from"
-        }
-      ],
-      "ticketLink": "https://restlesssociety.xyz/events",
-      "ticketNote": "Tickets from ₦10,000 through the organiser's site — the ticket page could not be read tonight, so check there for current tiers.",
-      "ticketStatus": "announced",
-      "sourceLinks": [
-        "https://restlesssociety.xyz/events",
-        "https://www.jaiyetracker.com/event/restless-december-1229"
-      ],
-      "unprovenPromoter": false,
-      "description": "Restless December, the sixth gathering from The Restless Society — an underground rave night at The Bell Events Centre, Lagos Island, 10 PM–6 AM.",
-      "series": null,
-      "ageLimit": null,
-      "address": null,
-      "flyerImageUrl": null,
-      "flyerDetailImageUrl": "https://raw.githubusercontent.com/fabat01/ravewatchlagos-data/main/images/posters/3da4e8b997cb4b994e7e8af54e0be1bbc5d3d9f36a13f766823aa8989e4cbcdf-detail.webp",
-      "lastVerified": "2026-12-29",
-      "changeLog": [
-        {
-          "date": "2026-12-26",
-          "description": "Added to the list."
-        }
-      ]
-    },
-    {
-      "address": "16B Ladipo Oluwole Street, Ikeja",
-      "ageLimit": null,
-      "area": "Ikeja",
-      "changeLog": [
-        {
-          "date": "2026-12-17",
-          "description": "Listed — Side Quest 2.0: End of the Year Party, 2026-12-29."
-        },
-        {
-          "date": "2026-12-28",
-          "description": "Tickets are now on sale through Jetron from ₦4,999. DJ kamol2 joins the lineup; doors 8:10 PM."
-        },
-        {
-          "date": "2026-12-29",
-          "description": "Tickets have sold out."
-        }
-      ],
-      "date": "2026-12-29",
-      "description": "A Gen Z end-of-year party in Ikeja, 8 PM–5 AM, hosted by DJ Wapsam with music and games.",
-      "djs": [
-        "DJ Wapsam",
-        "DJ kamol2"
-      ],
-      "doorsTime": "8:10 PM",
-      "eventType": "club",
-      "flyerDetailImageUrl": "https://raw.githubusercontent.com/fabat01/ravewatchlagos-data/main/images/posters/c1cf2ada865bf906f5a55d2d86606dc3d7765e7c290ece887b5f9d31190399ca-detail.webp",
-      "flyerImageUrl": null,
-      "genres": [],
-      "id": "side-quest-2-0-end-of-the-year-party-2026-12-29",
-      "lastVerified": "2026-12-29",
-      "name": "Side Quest 2.0: End of the Year Party",
-      "organiser": "Side Quest",
-      "priceTiers": [
-        {
-          "name": "Ticket",
-          "note": null,
-          "priceNaira": 4999
-        }
-      ],
-      "series": null,
-      "sourceLinks": [
-        "https://www.jaiyetracker.com/event/side-quest-2-0-end-of-the-year-party-1229",
-        "https://www.jetronticket.com/sidequest2-0"
-      ],
-      "ticketLink": "https://www.jetronticket.com/sidequest2-0",
-      "ticketNote": "Tickets have sold out. 8:10 PM–5 AM.",
-      "ticketStatus": "soldOut",
-      "unprovenPromoter": false,
-      "venueName": "Sinatra Place"
-    },
-    {
-      "address": null,
-      "ageLimit": null,
-      "area": "Lagos Island",
-      "changeLog": [
-        {
-          "date": "2026-12-10",
-          "description": "Listed — Village Nights 3, a night of DJs and after-dark energy at Detty December Village. General Access ₦25,000."
-        },
-        {
-          "date": "2026-12-17",
-          "description": "Music confirmed — Afrobeats, Amapiano and House all night."
-        },
-        {
-          "date": "2026-12-24",
-          "description": "Now billed as Sub X with Mavo — Dope Caesar DJing, Mavo special guest. Tickets ₦30,000–₦200,000."
-        },
-        {
-          "date": "2026-12-28",
-          "description": "Dope Caesar joins the lineup alongside headliner Mavo."
-        },
-        {
-          "date": "2026-12-29",
-          "description": "Table seats added — Black ₦600,000 to Diamond ₦1,600,000."
-        }
-      ],
-      "date": "2026-12-29",
-      "description": "Sub X at Detty December Village, Ilubirin — Dope Caesar on the decks with Mavo as special guest, plus Solana, Scotty Olorin, Zaylevenlten, Taves, Firstklaz and Tariq appearing. 9 PM–5 AM.",
-      "djs": [
-        "Dope Caesar"
-      ],
-      "doorsTime": "9 PM",
-      "eventType": "club",
-      "flyerDetailImageUrl": "https://raw.githubusercontent.com/fabat01/ravewatchlagos-data/main/images/posters/957cc59f123eed001b15e589a1fb8e02b6f31a0cef5fa5fd97357729709a6cc1-detail.webp",
-      "flyerImageUrl": null,
-      "genres": [],
-      "id": "detty-december-festival-village-nights-3-2026-12-29",
-      "lastVerified": "2026-12-29",
-      "name": "Sub X with Mavo",
-      "organiser": "Livespot",
-      "priceTiers": [
-        {
-          "name": "General Access",
-          "priceNaira": 30000
-        },
-        {
-          "name": "Golden Circle",
-          "priceNaira": 100000
-        },
-        {
-          "name": "VIP",
-          "priceNaira": 200000
-        },
-        {
-          "name": "Black table seat",
-          "priceNaira": 600000
-        },
-        {
-          "name": "Gold table seat",
-          "priceNaira": 900000
-        },
-        {
-          "name": "Platinum table seat",
-          "priceNaira": 1300000
-        },
-        {
-          "name": "Diamond table seat",
-          "priceNaira": 1600000
-        }
-      ],
-      "series": null,
-      "sourceLinks": [
-        "https://tix.dot360.co/event/detty-december-festival-detty-after-dark-copy",
-        "https://tix.dot360.co/event/detty-december-festival-club-x-2"
-      ],
-      "ticketLink": "https://tix.dot360.co/event/detty-december-festival-club-x-2",
-      "ticketNote": "Tickets on DOT TIX — General Access ₦30,000, Golden Circle ₦100,000, VIP ₦200,000.",
-      "ticketStatus": "ticketsOnSale",
-      "unprovenPromoter": false,
-      "venueName": "Detty December Village"
-    },
-    {
-      "address": "174b Ozumba Mbadiwe Avenue, Victoria Island",
-      "ageLimit": null,
-      "area": "Victoria Island",
-      "changeLog": [
-        {
-          "date": "2026-12-12",
-          "description": "New event added."
-        },
-        {
-          "date": "2026-12-27",
-          "description": "Venue announced: HIGHSTREET, 174b Ozumba Mbadiwe Avenue, Victoria Island."
-        }
-      ],
-      "date": "2026-12-29",
-      "description": "High-energy electronic music on a Tuesday night in Lagos for Detty December, 9 PM–5 AM at HIGHSTREET, 174b Ozumba Mbadiwe Avenue, Victoria Island. IFEME C.S. with Wanni x Handi.",
-      "djs": [
-        "IFEME C.S.",
-        "Wanni x Handi"
-      ],
-      "doorsTime": "9 PM",
-      "eventType": "rave",
-      "flyerDetailImageUrl": "https://raw.githubusercontent.com/fabat01/ravewatchlagos-data/main/images/posters/1eee927b418743bb189194d2abf914db3ef3fa44e7510a0d84a6b7789d8fc225-detail.webp",
-      "flyerImageUrl": null,
-      "genres": [
-        "Electronic"
-      ],
-      "id": "tamba-with-ifeme-cs-2026-12-29",
-      "lastVerified": "2026-12-29",
-      "name": "TAMBA with IFEME C.S.",
-      "organiser": "TAMBA",
-      "priceTiers": [
-        {
-          "name": "General",
-          "note": "Price not published on organiser page; tickets via Eventporte link on organiser site",
-          "priceNaira": null
-        }
-      ],
-      "series": "TAMBA",
-      "sourceLinks": [
-        "https://tambaworld.com",
-        "https://www.eventporte.com/event/tickets/tamba"
-      ],
-      "ticketLink": "https://www.eventporte.com/event/tickets/tamba",
-      "ticketNote": "Tickets through Eventporte — the ticket page could not be read tonight, so check there for current tiers. 9 PM–5 AM.",
-      "ticketStatus": "announced",
-      "unprovenPromoter": false,
-      "venueName": "HIGHSTREET"
-    },
-    {
-      "id": "the-barge-festive-soiree-2026-12-29",
-      "name": "The Barge Festive Soiree",
-      "organiser": "The Barge Lagos",
-      "series": null,
-      "date": "2026-12-29",
-      "doorsTime": "8 PM",
-      "venueName": "The Barge",
-      "area": "Ikoyi",
-      "address": "Five Cowries Creek, Falomo, Ikoyi, Lagos",
-      "genres": [],
-      "ageLimit": null,
-      "priceTiers": [
-        {
-          "name": "Early Bird",
-          "priceNaira": 30000
-        }
-      ],
-      "ticketLink": "https://eventtix.com.ng/events/the-barge-festive-soiree",
-      "ticketNote": "Early Bird was listed at ₦30,000 — the ticket page is currently unavailable, so check back for sales. 8 PM–3 AM.",
-      "ticketStatus": "announced",
-      "flyerImageUrl": null,
-      "flyerDetailImageUrl": "https://raw.githubusercontent.com/fabat01/ravewatchlagos-data/main/images/posters/ef111a2cdbdfca5f07b470af1bbe75e2d768c95d67ccd4af565daeb7daf75709-detail.webp",
-      "sourceLinks": [
-        "https://eventtix.com.ng/events/the-barge-festive-soiree"
-      ],
-      "lastVerified": "2026-12-29",
-      "changeLog": [
-        {
-          "date": "2026-12-25",
-          "description": "Listed — The Barge Festive Soiree at Five Cowries Creek, Ikoyi."
-        },
-        {
-          "date": "2026-12-26",
-          "description": "Ticket page currently unavailable — check back for sales."
-        }
-      ],
-      "unprovenPromoter": false,
-      "description": "Boat cruise and party on the Lagos waterways aboard The Barge at Five Cowries Creek, Falomo, Ikoyi, with DJ sets, food and drinks through the night. Dress to impress — best-dressed prize. 8 PM–3 AM.",
-      "eventType": "club"
-    },
-    {
       "address": "Glitz Event Center, Lekki, Lagos",
       "ageLimit": null,
       "area": "Lekki",
@@ -1113,59 +221,6 @@
       "ticketStatus": "announced",
       "unprovenPromoter": false,
       "venueName": "Kristal Lagos"
-    },
-    {
-      "series": null,
-      "endDate": null,
-      "address": "131 B, Ahmadu Bello Way, Victoria Island, Lagos",
-      "ageLimit": null,
-      "flyerImageUrl": null,
-      "unprovenPromoter": false,
-      "lastVerified": "2026-12-29",
-      "changeLog": [
-        {
-          "date": "2026-12-28",
-          "description": "Added to the list."
-        },
-        {
-          "date": "2026-12-29",
-          "description": "Next edition: Wednesday 30 December, 4 AM at Loud Lagos, Victoria Island — free entry with RSVP, with DJ Tunez and more."
-        }
-      ],
-      "id": "club-ijgb-rave-after-hour-2026-12-29",
-      "name": "CLUB IJGB (Rave After Hour) @ Loud Lagos",
-      "organiser": "The Luxury Nightlife Experience",
-      "date": "2026-12-30",
-      "doorsTime": "4 AM",
-      "venueName": "Loud Lagos",
-      "area": "Victoria Island",
-      "genres": [
-        "Afrobeats"
-      ],
-      "eventType": "club",
-      "priceTiers": [
-        {
-          "name": "Free Entry (RSVP)",
-          "priceNaira": 0,
-          "note": "RSVP on Book't"
-        }
-      ],
-      "ticketLink": "https://getbookt.io/events/club-ijgb-rave-after-hour-loud-lagos-2921",
-      "ticketStatus": "ticketsOnSale",
-      "ticketNote": "Free entry with RSVP on Book't. After-hours rave, 4 AM–11 AM, with DJ Tunez, DJ Hosh, DJ Bingo, DJ London Boy and DJ Chaplin.",
-      "description": "CLUB IJGB is an after-hours rave at Loud Lagos, Victoria Island — doors 4 AM, running to 11 AM, with DJ Tunez, DJ Hosh, DJ Bingo, DJ London Boy and DJ Chaplin. Free entry with RSVP.",
-      "sourceLinks": [
-        "https://getbookt.io/events/club-ijgb-rave-after-hour-loud-lagos-2920",
-        "https://getbookt.io/events/club-ijgb-rave-after-hour-loud-lagos-2921"
-      ],
-      "djs": [
-        "DJ Tunez",
-        "DJ Hosh",
-        "DJ Bingo",
-        "DJ London Boy",
-        "DJ Chaplin"
-      ],
-      "flyerDetailImageUrl": "https://raw.githubusercontent.com/fabat01/ravewatchlagos-data/main/images/posters/dd09caefc02643ef781203214b4046efd9d6404a82290f3ae1986f57bee317ca-detail.webp"
     },
     {
       "id": "detty-december-mask-party-dj-og-covenant-2026-12-30",
@@ -1510,7 +565,7 @@
       "flyerImageUrl": null,
       "genres": [],
       "id": "olsoldier-house-all-white-pool-party-2026-12-30",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "name": "Olsoldier House All White Pool Party",
       "organiser": "Olsoldier House",
       "priceTiers": [
@@ -1607,6 +662,10 @@
         {
           "date": "2026-12-29",
           "description": "Added — Party With DJ Wohevah at Konaspot."
+        },
+        {
+          "date": "2026-12-30",
+          "description": "Ticket sales have ended."
         }
       ],
       "date": "2026-12-30",
@@ -1622,7 +681,7 @@
         "Amapiano"
       ],
       "id": "party-with-dj-wohevah-at-konaspot-2026-12-30",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "name": "Party With DJ Wohevah at Konaspot",
       "organiser": "DJ Wohevah & Konaspot",
       "priceTiers": [
@@ -1638,16 +697,53 @@
       ],
       "series": null,
       "sourceLinks": [
-        "https://highlywelcome.com/event/party-with-dj-wohevah-at-konaspot"
+        "https://highlywelcome.com/event/party-with-dj-wohevah-at-konaspot",
+        "https://tix.africa/discover/party-with-deejay-wohevah-at-konaspot"
       ],
-      "ticketLink": null,
-      "ticketNote": "Tickets ₦5,000 including a complimentary signature cocktail; VIP ₦100,000. Table reservations by phone — see the listing for details.",
+      "ticketLink": "https://tix.africa/discover/party-with-deejay-wohevah-at-konaspot",
+      "ticketNote": "Ticket sales have ended. Tickets were ₦5,000 including a complimentary signature cocktail; VIP ₦100,000.",
       "ticketStatus": "announced",
       "unprovenPromoter": false,
       "venueName": "Konaspot, Greatville Hotels",
       "djs": [
         "DJ Wohevah"
       ]
+    },
+    {
+      "series": null,
+      "endDate": null,
+      "ageLimit": null,
+      "flyerImageUrl": null,
+      "unprovenPromoter": false,
+      "changeLog": [],
+      "lastVerified": "2026-12-30",
+      "id": "soul-and-sip-one-last-dance-2026-12-30",
+      "name": "Soul & Sip: One Last Dance",
+      "organiser": "Soul & Sip",
+      "date": "2026-12-30",
+      "doorsTime": "8 PM",
+      "venueName": "Romeo's House",
+      "area": "Victoria Island",
+      "address": "7 Bishop Aboyade Cole Street, Victoria Island, Lagos",
+      "genres": [
+        "R&B",
+        "Afrobeats"
+      ],
+      "priceTiers": [
+        {
+          "name": "Early Bird",
+          "priceNaira": 15000
+        }
+      ],
+      "ticketLink": "https://getbookt.io/events/soul-sip-one-last-dance",
+      "ticketStatus": "ticketsOnSale",
+      "ticketNote": "Tickets on sale on Book't — Early Bird ₦15,000. 8 PM till late, no phones on the dance floor.",
+      "sourceLinks": [
+        "https://getbookt.io/events/soul-sip-one-last-dance"
+      ],
+      "eventType": "club",
+      "description": "Soul & Sip closes the year at Romeo's House, Victoria Island — R&B, slow jams and Afrobeats from 8 PM till late. No phones on the dance floor.",
+      "flyerDetailImageUrl": "https://raw.githubusercontent.com/fabat01/ravewatchlagos-data/main/images/posters/adf7c3af8edd6c1d7a9d852c606951145390848a346d5a70fda8cbfbae616940-detail.webp"
     },
     {
       "address": "Lekki Phase 1 (exact location sent to attendees)",
@@ -1786,6 +882,57 @@
       "venueName": "Detty Festival Stage, Detty December Village"
     },
     {
+      "series": null,
+      "endDate": null,
+      "address": "21B Olosa Street, Victoria Island, Lagos",
+      "ageLimit": null,
+      "flyerImageUrl": null,
+      "unprovenPromoter": false,
+      "lastVerified": "2026-12-30",
+      "changeLog": [
+        {
+          "date": "2026-12-28",
+          "description": "Added to the list."
+        },
+        {
+          "date": "2026-12-29",
+          "description": "Next edition: Wednesday 30 December, 4 AM at Loud Lagos, Victoria Island — free entry with RSVP, with DJ Tunez and more."
+        },
+        {
+          "date": "2026-12-30",
+          "description": "Next edition Thursday 31 December, 4 AM–10 AM at Loud Lagos — free entry with RSVP."
+        }
+      ],
+      "id": "club-ijgb-rave-after-hour-2026-12-29",
+      "name": "CLUB IJGB (Rave After Hour) @ Loud Lagos",
+      "organiser": "The Luxury Nightlife Experience",
+      "date": "2026-12-31",
+      "doorsTime": "4 AM",
+      "venueName": "Loud Lagos",
+      "area": "Victoria Island",
+      "genres": [
+        "Afrobeats"
+      ],
+      "eventType": "club",
+      "priceTiers": [
+        {
+          "name": "Free Entry (RSVP)",
+          "priceNaira": 0,
+          "note": "RSVP on Book't"
+        }
+      ],
+      "ticketLink": "https://getbookt.io/events/club-ijgb-rave-after-hour-loud-lagos-2922",
+      "ticketStatus": "ticketsOnSale",
+      "ticketNote": "Free entry with RSVP on Book't. After-hours rave, 4 AM–10 AM, with top Lagos DJs.",
+      "description": "CLUB IJGB is an after-hours rave at Loud Lagos, Victoria Island — doors 4 AM on Thursday 31 December, running to 10 AM, with top Lagos DJs. Free entry with RSVP.",
+      "sourceLinks": [
+        "https://getbookt.io/events/club-ijgb-rave-after-hour-loud-lagos-2920",
+        "https://getbookt.io/events/club-ijgb-rave-after-hour-loud-lagos-2921",
+        "https://getbookt.io/events/club-ijgb-rave-after-hour-loud-lagos-2922"
+      ],
+      "flyerDetailImageUrl": "https://raw.githubusercontent.com/fabat01/ravewatchlagos-data/main/images/posters/dd09caefc02643ef781203214b4046efd9d6404a82290f3ae1986f57bee317ca-detail.webp"
+    },
+    {
       "address": "Lekki Phase 1, Lagos — full address with ticket",
       "ageLimit": null,
       "area": "Lekki Phase 1",
@@ -1910,7 +1057,7 @@
         "Amapiano"
       ],
       "id": "dark-mask-rave-2026-12-31",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "name": "Dark & Mask Rave",
       "organiser": "AlaafinofEko",
       "priceTiers": [
@@ -1934,6 +1081,48 @@
       "ticketStatus": "ticketsOnSale",
       "unprovenPromoter": false,
       "venueName": null
+    },
+    {
+      "series": null,
+      "endDate": null,
+      "ageLimit": null,
+      "flyerImageUrl": null,
+      "unprovenPromoter": false,
+      "changeLog": [],
+      "lastVerified": "2026-12-30",
+      "id": "distortion-room-2026-12-31",
+      "name": "Distortion Room",
+      "organiser": "AFTR HRS",
+      "date": "2026-12-31",
+      "doorsTime": "9 PM",
+      "venueName": "Rumens Place",
+      "area": "Ikoyi",
+      "address": "Rumens Road, Ikoyi, Lagos",
+      "genres": [],
+      "priceTiers": [
+        {
+          "name": "Early Bird",
+          "priceNaira": 5500
+        },
+        {
+          "name": "Regular",
+          "priceNaira": 6500
+        },
+        {
+          "name": "Final Release",
+          "priceNaira": 8500
+        }
+      ],
+      "ticketLink": "https://www.aftrhrs.ng/events/distortion-room",
+      "ticketStatus": "announced",
+      "ticketNote": "Tickets from ₦5,500. The ticket page is currently unavailable — check back for the purchase route.",
+      "sourceLinks": [
+        "https://www.jaiyetracker.com/event/distortion-room-1231",
+        "https://www.aftrhrs.ng/events/distortion-room"
+      ],
+      "eventType": "club",
+      "description": "AFTR HRS brings Distortion Room to Rumens Place, Ikoyi for New Year's Eve — a late-night rave running 9 PM to 6:30 AM, into sunrise.",
+      "flyerDetailImageUrl": "https://raw.githubusercontent.com/fabat01/ravewatchlagos-data/main/images/posters/1a6a609a307aedf7762f94711e1ea1f513b8953675d386744bee676cae1eb285-detail.webp"
     },
     {
       "id": "fireworks-and-music-night-at-voda-2026-12-31",
@@ -1964,7 +1153,7 @@
       "address": null,
       "flyerImageUrl": null,
       "flyerDetailImageUrl": null,
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "changeLog": [
         {
           "date": "2026-12-26",
@@ -2089,6 +1278,43 @@
       "venueName": "Lagos Waterfront"
     },
     {
+      "series": null,
+      "endDate": null,
+      "ageLimit": null,
+      "flyerImageUrl": null,
+      "unprovenPromoter": false,
+      "changeLog": [],
+      "lastVerified": "2026-12-30",
+      "id": "latitude-and-friends-free-crossover-rave-2026-12-31",
+      "name": "Latitude and Friends: Free Crossover Rave",
+      "organiser": "DJ Latitude",
+      "date": "2026-12-31",
+      "doorsTime": "8 PM",
+      "venueName": "Sixty by Chef Lú",
+      "area": "Lagos",
+      "address": "Sixty by Chef Lú, Lagos",
+      "genres": [],
+      "djs": [
+        "DJ Latitude"
+      ],
+      "priceTiers": [
+        {
+          "name": "Entry",
+          "priceNaira": 0,
+          "note": "free"
+        }
+      ],
+      "ticketLink": null,
+      "ticketStatus": "announced",
+      "ticketNote": "Free entry. No ticket link has been published — entry details at the venue.",
+      "sourceLinks": [
+        "https://musikplug.com/dj-latitude-builds-a-growing-community-with-latitude-friends/",
+        "https://circuitlife.app/p/web-obi-s-house-lagos-festival-experience-b49e6"
+      ],
+      "eventType": "club",
+      "description": "DJ Latitude's Latitude & Friends returns with a free crossover edition on New Year's Eve at Sixty by Chef Lú, from 8 PM — African dance music and community into 2027."
+    },
+    {
       "address": "3rd Floor, Dream Plaza, 7 Bishop Aboyade Cole Street, Victoria Island, Lagos",
       "ageLimit": "18+",
       "area": "Victoria Island",
@@ -2108,7 +1334,7 @@
         "Afrobeats"
       ],
       "id": "new-year-gala-buffet-night-char-and-barrel-2026-12-31",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "name": "New Year Gala Buffet Night: Last Pour",
       "organiser": "The Char & Barrel",
       "priceTiers": [
@@ -2160,7 +1386,7 @@
       "flyerImageUrl": null,
       "genres": [],
       "id": "nye-dj-day-jara-beach-resort-2026-12-31",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "name": "New Year's Eve DJ Day at Jara Beach Resort",
       "organiser": "Jara Beach Resort",
       "priceTiers": [
@@ -2249,7 +1475,7 @@
         "Afro House"
       ],
       "id": "one-last-sin-the-crossover-experience-2026-12-31",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "name": "One Last Sin: The Crossover Experience",
       "organiser": "DJ Nessa",
       "priceTiers": [
@@ -2334,6 +1560,10 @@
         {
           "date": "2026-12-28",
           "description": "Ticket prices confirmed: General Admission £20, Group of 3 £75 and Group of 5 £125, plus Eventbrite fees. 21+."
+        },
+        {
+          "date": "2026-12-30",
+          "description": "Ticket tiers updated — Early Bird £10.00, General Admission £17.00, VIP £25.00 plus fees."
         }
       ],
       "date": "2026-12-31",
@@ -2348,37 +1578,47 @@
       "flyerImageUrl": null,
       "genres": [
         "Afrobeats",
-        "Amapiano"
+        "Amapiano",
+        "House",
+        "Hip Hop",
+        "R&B"
       ],
       "id": "the-countdown-lituation-nye-2026-12-31",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "name": "The Countdown: Lituation NYE",
       "organiser": "LITUATION EVENTS",
       "priceTiers": [
         {
-          "name": "General Admission (1 person)",
+          "name": "Early Bird",
           "priceNaira": null,
-          "priceDisplay": "£20.00",
+          "priceDisplay": "£10.00",
+          "note": "+ £1.55 fee"
+        },
+        {
+          "name": "General Admission",
+          "priceNaira": null,
+          "priceDisplay": "£17.00",
+          "note": "+ £2.12 fee"
+        },
+        {
+          "name": "VIP",
+          "priceNaira": null,
+          "priceDisplay": "£25.00",
           "note": "+ £2.78 fee"
         },
         {
-          "name": "Group of 3",
+          "name": "Table for 6",
           "priceNaira": null,
-          "priceDisplay": "£75.00",
-          "note": "+ £8.46 fee"
-        },
-        {
-          "name": "Group of 5",
-          "priceNaira": null,
-          "priceDisplay": "£125.00",
-          "note": "+ £13.64 fee"
+          "priceDisplay": "£340.00",
+          "note": "+ £28.51 fee"
         }
       ],
       "sourceLinks": [
-        "https://www.eventbrite.com/e/the-countdown-new-years-eve-tickets-2004902387010"
+        "https://www.eventbrite.com/e/the-countdown-new-years-eve-tickets-2004902387010",
+        "https://tix.africa/discover/the-countdown-new-year-s-eve"
       ],
       "ticketLink": "https://www.eventbrite.com/e/the-countdown-new-years-eve-tickets-2004902387010",
-      "ticketNote": "Tickets on sale on Eventbrite from £22.78 to £138.64. Casa 45, Victoria Island, 10 PM–5 AM with DJ Consequence and DJ Biosky.",
+      "ticketNote": "Tickets on sale on Eventbrite from £10.00 plus fees. Casa 45, Victoria Island, 10 PM–5 AM with DJ Consequence and DJ Biosky.",
       "ticketStatus": "ticketsOnSale",
       "unprovenPromoter": false,
       "venueName": "Casa 45"
@@ -2397,14 +1637,14 @@
       "description": "Start the New Year on the sand at Museyo Beach, Eleko — DJ sessions, Afrobeats and Amapiano, a bonfire, beach games and dancing under the stars, 7 PM–5 AM.",
       "doorsTime": "7 PM",
       "eventType": "club",
-      "flyerDetailImageUrl": null,
+      "flyerDetailImageUrl": "https://raw.githubusercontent.com/fabat01/ravewatchlagos-data/main/images/posters/996f3d8282d4bfc885eabb950d833378c55fa603a1e2907c9ae4be52dba8333e-detail.webp",
       "flyerImageUrl": null,
       "genres": [
         "Afrobeats",
         "Amapiano"
       ],
       "id": "beach-fever-rave-till-sunrise-2027-01-01",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "name": "Beach Fever: Rave Till Sunrise",
       "organiser": "Unknown organiser",
       "priceTiers": [
@@ -3204,7 +2444,7 @@
         }
       ],
       "ticketLink": "https://egotickets.com/events/trip-to-vibe-land",
-      "ticketNote": "Tickets through EgoTickets — check there for current prices. 9 PM–12 AM at Atlantic Shores Resort, Ilashe.",
+      "ticketNote": "Tickets through EgoTickets — the ticket page is currently unavailable, so check back for sales. 9 PM–12 AM at Atlantic Shores Resort, Ilashe.",
       "ticketStatus": "announced",
       "sourceLinks": [
         "https://egotickets.com/events/trip-to-vibe-land",
@@ -4675,6 +3915,10 @@
         {
           "date": "2026-12-26",
           "description": "Venue area confirmed: Admiralty Way, Lekki Phase 1, from 9 PM. Ticket tiers updated."
+        },
+        {
+          "date": "2026-12-30",
+          "description": "Ticket tiers updated — General Admission ₦5,000, Couples ₦18,000."
         }
       ],
       "date": "2027-02-06",
@@ -4705,29 +3949,25 @@
       ],
       "id": "velvet-chaos-2027-02-06",
       "instagram": null,
-      "lastVerified": "2026-12-27",
+      "lastVerified": "2026-12-30",
       "name": "Velvet Chaos",
       "organiser": "The Underworld Collective",
       "priceTiers": [
         {
-          "name": "Early Bird Access",
-          "priceNaira": 5000,
-          "note": "plus fees"
+          "name": "General Admission (Regular Wave)",
+          "priceNaira": 5000
         },
         {
-          "name": "Standard Access",
-          "priceNaira": 10000,
-          "note": "plus fees"
+          "name": "GA + 1 Drink (Wave 2)",
+          "priceNaira": 10000
         },
         {
-          "name": "VIP Access",
-          "priceNaira": 20000,
-          "note": "plus fees"
+          "name": "GA + 2 Drinks (Wave 3)",
+          "priceNaira": 14000
         },
         {
-          "name": "VIP Table Package",
-          "priceNaira": 150000,
-          "note": "plus fees"
+          "name": "Couples Ticket",
+          "priceNaira": 18000
         }
       ],
       "series": null,
@@ -4735,7 +3975,7 @@
         "https://getbookt.io/events/velvet-chaos"
       ],
       "ticketLink": "https://getbookt.io/events/velvet-chaos",
-      "ticketNote": "Tickets on sale on Book't — Early Bird Access ₦5,000, Standard Access ₦10,000, VIP Access ₦20,000, VIP Table Package ₦150,000 (plus fees). 9 PM–6 AM.",
+      "ticketNote": "Tickets on sale on Book't — General Admission ₦5,000, GA + 1 Drink ₦10,000, GA + 2 Drinks ₦14,000, Couples ₦18,000. 9 PM–6 AM.",
       "ticketStatus": "ticketsOnSale",
       "unprovenPromoter": false,
       "venueName": "Admiralty Way"
@@ -4883,5 +4123,5 @@
       "venueName": null
     }
   ],
-  "generatedAt": "2026-12-30T00:08:26Z"
+  "generatedAt": "2026-12-31T00:06:43Z"
 }
